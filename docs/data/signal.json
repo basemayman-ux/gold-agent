@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-01T12:50:35.363215+00:00",
- "dubai_time": "Tue 01 Dec 2026, 16:50",
+ "generated_utc": "2026-12-01T13:00:54.120385+00:00",
+ "dubai_time": "Tue 01 Dec 2026, 17:00",
  "session": "London/NY overlap",
- "price": 3663.57,
+ "price": 3663.0,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-01T12:45:00+00:00",
+ "data_age_min": 0.9,
+ "last_bar_utc": "2026-12-01T12:55:00+00:00",
  "warnings": [],
- "regime": "Trend",
+ "regime": "Breakout",
  "bias": {
   "H4": "Bearish",
-  "H1": "Bearish",
+  "H1": "Bullish",
   "M15": "Bullish",
   "M5": "Bullish"
  },
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3636.38,
+  "value": 3636.97,
   "side": "Above",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 47.7,
- "rsi14": 53.5,
+ "rsi7": 45.7,
+ "rsi14": 51.5,
  "adx14": {
-  "M5": 20.2,
-  "M15": 24.1
+  "M5": 19.6,
+  "M15": 24.6
  },
  "atr14": {
-  "M5": 4.5,
-  "M15": 8.15,
-  "percentile": 73
+  "M5": 4.65,
+  "M15": 8.06,
+  "percentile": 76
  },
  "volume": "RVOL 7.99\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -70,7 +70,7 @@
   "developing": {
    "poc": 3654.25,
    "vah": 3670.5,
-   "val": 3618.5,
+   "val": 3619.0,
    "bins": [
     [
      3587.25,
@@ -666,71 +666,71 @@
     ],
     [
      3661.25,
-     371.5
+     427.2
     ],
     [
      3661.75,
-     330.4
+     386.1
     ],
     [
      3662.25,
-     312.8
+     368.5
     ],
     [
      3662.75,
-     273.4
+     329.1
     ],
     [
      3663.25,
-     378.4
+     434.1
     ],
     [
      3663.75,
-     490.9
+     604.7
     ],
     [
      3664.25,
-     552.1
+     665.8
     ],
     [
      3664.75,
-     439.6
+     553.4
     ],
     [
      3665.25,
-     439.6
+     553.4
     ],
     [
      3665.75,
-     469.7
+     583.5
     ],
     [
      3666.25,
-     469.7
+     527.8
     ],
     [
      3666.75,
-     308.4
+     366.5
     ],
     [
      3667.25,
-     366.7
+     424.7
     ],
     [
      3667.75,
-     366.7
+     424.7
     ],
     [
      3668.25,
-     382.9
+     441.0
     ],
     [
      3668.75,
-     382.9
+     441.0
     ],
     [
      3669.25,
-     352.6
+     410.7
     ],
     [
      3669.75,
@@ -798,15 +798,15 @@
     ]
    ]
   },
-  "context": "Sweep happened at the value-area high (responsive selling)"
+  "context": "Price inside value, no edge from the profile"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.14,
-  "session_delta": 3311.0,
-  "session_slope": -811.0,
-  "divergence": true,
-  "absorption": false
+  "leg_ratio": -0.141,
+  "session_delta": 2663.0,
+  "session_slope": -1048.0,
+  "divergence": null,
+  "absorption": null
  },
  "liquidity_event": "London high 3669.88 swept (buy-side), displacement",
  "bos_choch": "M5 BOS bullish through 3664.38 at 15:30",
@@ -847,7 +847,7 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3665.99 / buy 3666.22 (spread $0.23)",
+ "spread": "eToro now: sell 3667.60 / buy 3667.88 (spread $0.28)",
  "score": 88,
  "score_parts": {
   "structure": 17,
@@ -875,7 +875,7 @@
   "Range stop is 3.3\u00d7 ATR away, too wide",
   "Range trade: range high 3669.88 swept, then displacement",
   "Gold has ranged 3623.67\u20133669.88 (tested 2\u00d7 low, 2\u00d7 high); target is the bottom of the range",
-  "RSI7 48, M15 ADX 24"
+  "RSI7 46, M15 ADX 25"
  ],
  "invalidation": null,
  "levels": [
@@ -934,6 +934,12 @@
    "swept": false
   },
   {
+   "name": "M15 swing low",
+   "price": 3655.5,
+   "side": "sell",
+   "swept": false
+  },
+  {
    "name": "Asian high",
    "price": 3646.62,
    "side": "buy",
@@ -968,37 +974,9 @@
    "price": 3623.67,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "M15 swing low",
-   "price": 3611.97,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1796084400,
-   "o": 3611.46,
-   "h": 3613.03,
-   "l": 3609.63,
-   "c": 3612.34,
-   "e20": 3621.2,
-   "e50": 3626.02,
-   "vw": 3619.44,
-   "dl": 200.0
-  },
-  {
-   "t": 1796084700,
-   "o": 3612.34,
-   "h": 3612.77,
-   "l": 3609.59,
-   "c": 3609.79,
-   "e20": 3620.12,
-   "e50": 3625.39,
-   "vw": 3619.02,
-   "dl": -181.0
-  },
   {
    "t": 1796085000,
    "o": 3609.75,
@@ -2613,8 +2591,8 @@
    "c": 3663.92,
    "e20": 3662.78,
    "e50": 3657.05,
-   "vw": 3636.38,
-   "dl": -0.0
+   "vw": 3636.72,
+   "dl": -687.0
   },
   {
    "t": 1796129100,
@@ -2624,8 +2602,30 @@
    "c": 3663.57,
    "e20": 3662.85,
    "e50": 3657.31,
-   "vw": 3636.38,
+   "vw": 3636.97,
+   "dl": 39.0
+  },
+  {
+   "t": 1796129400,
+   "o": 3663.57,
+   "h": 3668.2,
+   "l": 3663.53,
+   "c": 3667.46,
+   "e20": 3663.29,
+   "e50": 3657.7,
+   "vw": 3636.97,
    "dl": 0.0
+  },
+  {
+   "t": 1796129700,
+   "o": 3667.46,
+   "h": 3667.82,
+   "l": 3661.42,
+   "c": 3663.0,
+   "e20": 3663.26,
+   "e50": 3657.91,
+   "vw": 3636.97,
+   "dl": -0.0
   }
  ],
  "journal": {
