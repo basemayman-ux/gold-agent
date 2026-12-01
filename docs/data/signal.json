@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-01T14:40:44.250842+00:00",
- "dubai_time": "Tue 01 Dec 2026, 18:40",
+ "generated_utc": "2026-12-01T14:50:30.693647+00:00",
+ "dubai_time": "Tue 01 Dec 2026, 18:50",
  "session": "London/NY overlap",
- "price": 3628.66,
+ "price": 3644.16,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-01T14:35:00+00:00",
+ "data_age_min": 0.5,
+ "last_bar_utc": "2026-12-01T14:45:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3639.72,
-  "side": "Below",
-  "crosses_2h": 3,
+  "value": 3639.42,
+  "side": "Choppy",
+  "crosses_2h": 4,
   "volume_weighted": true
  },
- "rsi7": 19.1,
- "rsi14": 25.5,
+ "rsi7": 57.0,
+ "rsi14": 47.8,
  "adx14": {
-  "M5": 29.1,
-  "M15": 21.1
+  "M5": 28.1,
+  "M15": 21.7
  },
  "atr14": {
-  "M5": 5.54,
-  "M15": 8.59,
-  "percentile": 85
+  "M5": 6.12,
+  "M15": 8.77,
+  "percentile": 89
  },
- "volume": "RVOL 3.27\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 3.32\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,8 +69,8 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3646.75,
-   "vah": 3669.5,
-   "val": 3630.0,
+   "vah": 3668.5,
+   "val": 3628.5,
    "bins": [
     [
      3587.25,
@@ -390,95 +390,95 @@
     ],
     [
      3626.75,
-     166.8
+     239.8
     ],
     [
      3627.25,
-     184.3
+     257.3
     ],
     [
      3627.75,
-     187.5
+     260.5
     ],
     [
      3628.25,
-     196.1
+     366.4
     ],
     [
      3628.75,
-     234.8
+     405.0
     ],
     [
      3629.25,
-     271.0
+     441.2
     ],
     [
      3629.75,
-     390.8
+     561.0
     ],
     [
      3630.25,
-     439.2
+     609.5
     ],
     [
      3630.75,
-     446.4
+     616.6
     ],
     [
      3631.25,
-     448.9
+     619.1
     ],
     [
      3631.75,
-     474.7
+     644.9
     ],
     [
      3632.25,
-     493.9
+     664.1
     ],
     [
      3632.75,
-     547.0
+     717.3
     ],
     [
      3633.25,
-     470.5
+     567.7
     ],
     [
      3633.75,
-     398.3
+     495.6
     ],
     [
      3634.25,
-     435.8
+     533.0
     ],
     [
      3634.75,
-     439.8
+     537.0
     ],
     [
      3635.25,
-     391.3
+     488.6
     ],
     [
      3635.75,
-     424.0
+     521.2
     ],
     [
      3636.25,
-     752.0
+     849.3
     ],
     [
      3636.75,
-     755.3
+     852.6
     ],
     [
      3637.25,
-     805.4
+     902.7
     ],
     [
      3637.75,
-     785.1
+     882.4
     ],
     [
      3638.25,
@@ -798,13 +798,13 @@
     ]
    ]
   },
-  "context": "Buying in the lower half of developing value"
+  "context": "Buying right under a POC/VAH (supply overhead)"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.066,
-  "session_delta": -201.0,
-  "session_slope": -678.0,
+  "leg_ratio": -0.132,
+  "session_delta": -1262.0,
+  "session_slope": -2715.0,
   "divergence": true,
   "absorption": true
  },
@@ -847,14 +847,14 @@
   ],
   "detail": "ISM Manufacturing PMI at 19:00 Dubai (score reduced, not blocked)"
  },
- "spread": "eToro now: sell 3629.93 / buy 3630.13 (spread $0.20)",
- "score": 57,
+ "spread": "eToro now: sell 3642.78 / buy 3642.98 (spread $0.20)",
+ "score": 64,
  "score_parts": {
   "structure": 10,
   "liquidity": 20,
-  "momentum": 3,
-  "vwap": 1,
-  "volume_flow": 9,
+  "momentum": 8,
+  "vwap": 5,
+  "volume_flow": 7,
   "volatility": 5,
   "session": 5,
   "news": 4
@@ -870,7 +870,7 @@
  "plan": null,
  "why": [
   "H4 (Bearish) and H1 (Bullish) conflict",
-  "Setup score would be 57/100 (not tradable while blocked)"
+  "Setup score would be 64/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -972,28 +972,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796091000,
-   "o": 3596.71,
-   "h": 3599.89,
-   "l": 3592.16,
-   "c": 3599.89,
-   "e20": 3604.16,
-   "e50": 3613.35,
-   "vw": 3609.45,
-   "dl": 268.0
-  },
-  {
-   "t": 1796091300,
-   "o": 3600.17,
-   "h": 3605.55,
-   "l": 3600.13,
-   "c": 3602.37,
-   "e20": 3603.99,
-   "e50": 3612.92,
-   "vw": 3609.25,
-   "dl": -78.0
-  },
   {
    "t": 1796091600,
    "o": 3602.28,
@@ -2608,8 +2586,8 @@
    "c": 3631.31,
    "e20": 3646.54,
    "e50": 3651.72,
-   "vw": 3639.72,
-   "dl": -0.0
+   "vw": 3639.54,
+   "dl": -716.0
   },
   {
    "t": 1796135700,
@@ -2619,8 +2597,30 @@
    "c": 3628.66,
    "e20": 3644.84,
    "e50": 3650.81,
-   "vw": 3639.72,
-   "dl": -0.0
+   "vw": 3639.42,
+   "dl": -345.0
+  },
+  {
+   "t": 1796136000,
+   "o": 3628.66,
+   "h": 3636.1,
+   "l": 3628.56,
+   "c": 3632.72,
+   "e20": 3643.69,
+   "e50": 3650.11,
+   "vw": 3639.42,
+   "dl": 0.0
+  },
+  {
+   "t": 1796136300,
+   "o": 3632.72,
+   "h": 3644.45,
+   "l": 3632.65,
+   "c": 3644.16,
+   "e20": 3643.73,
+   "e50": 3649.87,
+   "vw": 3639.42,
+   "dl": 0.0
   }
  ],
  "journal": {
