@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-03T21:30:42.866513+00:00",
- "dubai_time": "Fri 04 Dec 2026, 01:30",
+ "generated_utc": "2026-12-03T21:40:34.810988+00:00",
+ "dubai_time": "Fri 04 Dec 2026, 01:40",
  "session": "Late US / off-hours",
- "price": 3739.41,
+ "price": 3734.16,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-03T21:25:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-03T21:35:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,15 +42,15 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3722.26,
+  "value": 3722.29,
   "side": "Above",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 31.7,
- "rsi14": 35.3,
+ "rsi7": 20.2,
+ "rsi14": 29.3,
  "adx14": {
-  "M5": 31.0,
+  "M5": 34.7,
   "M15": 20.7
  },
  "atr14": {
@@ -870,27 +870,27 @@
     ],
     [
      3737.25,
-     1045.8
+     1098.9
     ],
     [
      3737.75,
-     1033.7
+     1111.1
     ],
     [
      3738.25,
-     1298.4
+     1375.8
     ],
     [
      3738.75,
-     1421.3
+     1498.7
     ],
     [
      3739.25,
-     1534.4
+     1611.8
     ],
     [
      3739.75,
-     1335.8
+     1413.2
     ],
     [
      3740.25,
@@ -1206,9 +1206,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.367,
-  "session_delta": 18708.0,
-  "session_slope": -2048.0,
+  "leg_ratio": -0.357,
+  "session_delta": 18627.0,
+  "session_slope": -2165.0,
   "divergence": null,
   "absorption": null
  },
@@ -1236,11 +1236,11 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3743.09 / buy 3743.29 (spread $0.20)",
- "score": 69,
+ "spread": "eToro now: sell 3743.65 / buy 3743.85 (spread $0.20)",
+ "score": 61,
  "score_parts": {
   "structure": 18,
-  "liquidity": 15,
+  "liquidity": 7,
   "momentum": 3,
   "vwap": 8,
   "volume_flow": 10,
@@ -1258,12 +1258,13 @@
  "min_score": 85,
  "plan": null,
  "why": [
+  "No logical structural stop available",
   "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
   "M5 bullish BOS through 3764.00",
   "H4 neutral (H4 price near EMA200 or structure disagrees), H1 bullish, M15 neutral",
-  "RSI7 32, RSI14 35, M15 ADX 21, RVOL 1.5\u00d7",
-  "Profile & flow: Accepted above prior VAH 3680.00 (initiative buying); setup-leg delta -0.37",
-  "Weak components: momentum, session"
+  "RSI7 20, RSI14 29, M15 ADX 21, RVOL 1.5\u00d7",
+  "Profile & flow: Accepted above prior VAH 3680.00 (initiative buying); setup-leg delta -0.36",
+  "Weak components: liquidity, momentum, session"
  ],
  "invalidation": null,
  "levels": [
@@ -1365,28 +1366,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796288400,
-   "o": 3652.57,
-   "h": 3657.48,
-   "l": 3652.57,
-   "c": 3653.08,
-   "e20": 3658.25,
-   "e50": 3660.46,
-   "vw": 3660.49,
-   "dl": -349.0
-  },
-  {
-   "t": 1796288700,
-   "o": 3653.09,
-   "h": 3656.94,
-   "l": 3652.87,
-   "c": 3655.57,
-   "e20": 3657.99,
-   "e50": 3660.27,
-   "vw": 3660.46,
-   "dl": 105.0
-  },
   {
    "t": 1796289000,
    "o": 3655.56,
@@ -3001,8 +2980,8 @@
    "c": 3738.01,
    "e20": 3746.26,
    "e50": 3749.52,
-   "vw": 3722.26,
-   "dl": -0.0
+   "vw": 3722.28,
+   "dl": -142.0
   },
   {
    "t": 1796333100,
@@ -3012,8 +2991,30 @@
    "c": 3739.41,
    "e20": 3745.6,
    "e50": 3749.13,
-   "vw": 3722.26,
-   "dl": 0.0
+   "vw": 3722.29,
+   "dl": 61.0
+  },
+  {
+   "t": 1796333400,
+   "o": 3739.44,
+   "h": 3739.99,
+   "l": 3735.91,
+   "c": 3736.64,
+   "e20": 3744.75,
+   "e50": 3748.64,
+   "vw": 3722.29,
+   "dl": -0.0
+  },
+  {
+   "t": 1796333700,
+   "o": 3736.63,
+   "h": 3737.26,
+   "l": 3733.46,
+   "c": 3734.16,
+   "e20": 3743.74,
+   "e50": 3748.07,
+   "vw": 3722.29,
+   "dl": -0.0
   }
  ],
  "journal": {
