@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-06T23:00:46.818420+00:00",
- "dubai_time": "Mon 07 Dec 2026, 03:00",
+ "generated_utc": "2026-12-06T23:10:34.157896+00:00",
+ "dubai_time": "Mon 07 Dec 2026, 03:10",
  "session": "Late US / off-hours",
- "price": 3791.88,
+ "price": 3795.21,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 60.8,
- "last_bar_utc": "2026-12-06T21:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-06T23:05:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3791.9,
+  "value": 3792.61,
   "side": "Choppy",
   "crosses_2h": 12,
   "volume_weighted": true
  },
- "rsi7": 57.1,
- "rsi14": 47.2,
+ "rsi7": 62.8,
+ "rsi14": 56.4,
  "adx14": {
-  "M5": 19.7,
+  "M5": 20.0,
   "M15": 33.7
  },
  "atr14": {
-  "M5": 1.54,
+  "M5": 2.61,
   "M15": 2.56,
-  "percentile": 45
+  "percentile": 51
  },
- "volume": "RVOL 1.66\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.67\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -83,8 +83,8 @@
   "divergence": false,
   "absorption": false
  },
- "liquidity_event": "M15 swing low 3788.32 swept (sell-side), displacement",
- "bos_choch": "M5 BOS bearish through 3788.57 at 01:15",
+ "liquidity_event": "M15 swing low 3786.51 swept (sell-side), displacement",
+ "bos_choch": "M5 BOS bearish through 3787.91 at 03:00",
  "news": {
   "risk": "Low",
   "status": "live",
@@ -122,13 +122,13 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3791.88 / buy 3802.88 (spread $11.00)",
- "score": 64,
+ "spread": "eToro now: sell 3799.99 / buy 3800.39 (spread $0.40)",
+ "score": 66,
  "score_parts": {
   "structure": 17,
-  "liquidity": 17,
-  "momentum": 7,
-  "vwap": 0,
+  "liquidity": 12,
+  "momentum": 9,
+  "vwap": 5,
   "volume_flow": 8,
   "volatility": 5,
   "session": 0,
@@ -144,8 +144,11 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "STALE DATA \u2014 last closed M5 bar is 61 min old",
-  "Setup score would be 64/100 (not tradable while blocked)"
+  "M15 swing low at 3786.51 swept, then displacement",
+  "H4 bullish (Price clearly above H4 EMA200), H1 bullish, M15 bearish",
+  "RSI7 63, RSI14 56, M15 ADX 34, RVOL 1.7\u00d7",
+  "Profile & flow: Profile unavailable; setup-leg delta +0.17",
+  "Weak components: session"
  ],
  "invalidation": null,
  "levels": [
@@ -204,13 +207,7 @@
    "swept": true
   },
   {
-   "name": "Equal lows",
-   "price": 3786.61,
-   "side": "sell",
-   "swept": false
-  },
-  {
-   "name": "Equal lows",
+   "name": "H1 swing low",
    "price": 3786.51,
    "side": "sell",
    "swept": false
@@ -244,31 +241,15 @@
    "price": 3781.38,
    "side": "sell",
    "swept": false
+  },
+  {
+   "name": "H1 swing low",
+   "price": 3780.74,
+   "side": "sell",
+   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1796549400,
-   "o": 3789.92,
-   "h": 3789.98,
-   "l": 3789.92,
-   "c": 3789.95,
-   "e20": 3786.77,
-   "e50": 3785.65,
-   "vw": 3789.95,
-   "dl": -0.0
-  },
-  {
-   "t": 1796549700,
-   "o": 3789.95,
-   "h": 3790.8,
-   "l": 3789.91,
-   "c": 3790.8,
-   "e20": 3787.15,
-   "e50": 3785.85,
-   "vw": 3790.5,
-   "dl": 0.0
-  },
   {
    "t": 1796550000,
    "o": 3790.8,
@@ -1896,6 +1877,28 @@
    "e50": 3793.15,
    "vw": 3791.9,
    "dl": -0.0
+  },
+  {
+   "t": 1796598000,
+   "o": 3788.14,
+   "h": 3791.92,
+   "l": 3785.09,
+   "c": 3785.51,
+   "e20": 3791.34,
+   "e50": 3792.85,
+   "vw": 3787.51,
+   "dl": -0.0
+  },
+  {
+   "t": 1796598300,
+   "o": 3785.6,
+   "h": 3797.12,
+   "l": 3785.5,
+   "c": 3795.21,
+   "e20": 3791.7,
+   "e50": 3792.94,
+   "vw": 3792.61,
+   "dl": 0.0
   }
  ],
  "journal": {
