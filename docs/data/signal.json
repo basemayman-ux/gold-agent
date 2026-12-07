@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-07T14:05:28.316216+00:00",
- "dubai_time": "Mon 07 Dec 2026, 18:05",
+ "generated_utc": "2026-12-07T14:10:37.309570+00:00",
+ "dubai_time": "Mon 07 Dec 2026, 18:10",
  "session": "London/NY overlap",
- "price": 3754.0,
+ "price": 3753.91,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.5,
- "last_bar_utc": "2026-12-07T14:00:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-07T14:05:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,28 +42,28 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3776.35,
+  "value": 3776.26,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 38.8,
- "rsi14": 41.7,
+ "rsi7": 38.7,
+ "rsi14": 41.6,
  "adx14": {
   "M5": 20.9,
   "M15": 23.3
  },
  "atr14": {
-  "M5": 6.46,
+  "M5": 6.34,
   "M15": 9.13,
-  "percentile": 89
+  "percentile": 88
  },
  "volume": "RVOL 5.30\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
    "poc": 3646.25,
-   "vah": 3731.0,
+   "vah": 3730.5,
    "val": 3631.0
   },
   "naked_pocs": [
@@ -123,63 +123,63 @@
     ],
     [
      3756.25,
-     687.1
+     712.5
     ],
     [
      3756.75,
-     821.6
+     847.0
     ],
     [
      3757.25,
-     871.1
+     896.5
     ],
     [
      3757.75,
-     1018.1
+     1043.5
     ],
     [
      3758.25,
-     1073.3
+     1098.7
     ],
     [
      3758.75,
-     1122.1
+     1147.5
     ],
     [
      3759.25,
-     1122.1
+     1147.5
     ],
     [
      3759.75,
-     1006.5
+     1031.9
     ],
     [
      3760.25,
-     1008.1
+     1033.5
     ],
     [
      3760.75,
-     986.9
+     1012.3
     ],
     [
      3761.25,
-     1037.3
+     1062.7
     ],
     [
      3761.75,
-     1081.8
+     1107.2
     ],
     [
      3762.25,
-     1114.3
+     1139.7
     ],
     [
      3762.75,
-     1096.3
+     1121.7
     ],
     [
      3763.25,
-     1114.5
+     1139.9
     ],
     [
      3763.75,
@@ -667,9 +667,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.086,
-  "session_delta": -2301.0,
-  "session_slope": -134.0,
+  "leg_ratio": -0.073,
+  "session_delta": -2529.0,
+  "session_slope": -565.0,
   "divergence": false,
   "absorption": false
  },
@@ -712,7 +712,7 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3756.06 / buy 3756.26 (spread $0.20)",
+ "spread": "eToro now: sell 3755.89 / buy 3756.09 (spread $0.20)",
  "score": 79,
  "score_parts": {
   "structure": 15,
@@ -738,7 +738,7 @@
   "M15 swing high at 3766.84 swept, then displacement",
   "H4 neutral (H4 price near EMA200 or structure disagrees), H1 bearish, M15 bearish",
   "RSI7 39, RSI14 42, M15 ADX 23, RVOL 5.3\u00d7",
-  "Profile & flow: Sweep happened at the value-area high (responsive selling); setup-leg delta -0.09"
+  "Profile & flow: Sweep happened at the value-area high (responsive selling); setup-leg delta -0.07"
  ],
  "invalidation": null,
  "levels": [
@@ -816,7 +816,7 @@
   },
   {
    "name": "Prior VAH",
-   "price": 3731.0,
+   "price": 3730.5,
    "side": "sell",
    "swept": false
   },
@@ -840,17 +840,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796607300,
-   "o": 3766.65,
-   "h": 3768.02,
-   "l": 3758.76,
-   "c": 3759.81,
-   "e20": 3789.23,
-   "e50": 3795.54,
-   "vw": 3793.52,
-   "dl": -722.0
-  },
   {
    "t": 1796607600,
    "o": 3759.81,
@@ -2476,8 +2465,8 @@
    "c": 3757.62,
    "e20": 3760.95,
    "e50": 3765.38,
-   "vw": 3776.35,
-   "dl": -0.0
+   "vw": 3776.26,
+   "dl": -228.0
   },
   {
    "t": 1796652000,
@@ -2487,7 +2476,18 @@
    "c": 3754.0,
    "e20": 3760.29,
    "e50": 3764.94,
-   "vw": 3776.35,
+   "vw": 3776.26,
+   "dl": -0.0
+  },
+  {
+   "t": 1796652300,
+   "o": 3754.0,
+   "h": 3756.84,
+   "l": 3751.99,
+   "c": 3753.91,
+   "e20": 3759.68,
+   "e50": 3764.5,
+   "vw": 3776.26,
    "dl": -0.0
   }
  ],
