@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-07T13:20:37.676067+00:00",
- "dubai_time": "Mon 07 Dec 2026, 17:20",
+ "generated_utc": "2026-12-07T13:25:29.277668+00:00",
+ "dubai_time": "Mon 07 Dec 2026, 17:25",
  "session": "London/NY overlap",
- "price": 3762.58,
+ "price": 3762.03,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-07T13:15:00+00:00",
+ "data_age_min": 0.5,
+ "last_bar_utc": "2026-12-07T13:20:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,19 +42,19 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3778.21,
+  "value": 3778.13,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 56.0,
- "rsi14": 48.2,
+ "rsi7": 53.7,
+ "rsi14": 47.3,
  "adx14": {
-  "M5": 25.7,
+  "M5": 24.4,
   "M15": 23.4
  },
  "atr14": {
-  "M5": 5.26,
+  "M5": 5.23,
   "M15": 8.44,
   "percentile": 75
  },
@@ -119,51 +119,51 @@
     ],
     [
      3758.25,
-     741.6
+     770.2
     ],
     [
      3758.75,
-     814.5
+     843.2
     ],
     [
      3759.25,
-     814.5
+     843.2
     ],
     [
      3759.75,
-     795.5
+     824.2
     ],
     [
      3760.25,
-     748.8
+     777.4
     ],
     [
      3760.75,
-     727.6
+     756.3
     ],
     [
      3761.25,
-     778.0
+     806.7
     ],
     [
      3761.75,
-     778.0
+     806.7
     ],
     [
      3762.25,
-     810.4
+     839.1
     ],
     [
      3762.75,
-     833.8
+     862.5
     ],
     [
      3763.25,
-     852.0
+     880.7
     ],
     [
      3763.75,
-     946.9
+     975.6
     ],
     [
      3764.25,
@@ -647,9 +647,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.181,
-  "session_delta": -1963.0,
-  "session_slope": -491.0,
+  "leg_ratio": -0.149,
+  "session_delta": -1753.0,
+  "session_slope": 158.0,
   "divergence": null,
   "absorption": null
  },
@@ -692,22 +692,22 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3763.29 / buy 3763.49 (spread $0.20)",
- "score": 83,
+ "spread": "eToro now: sell 3758.99 / buy 3759.19 (spread $0.20)",
+ "score": 88,
  "score_parts": {
   "structure": 22,
   "liquidity": 16,
   "momentum": 12,
   "vwap": 8,
-  "volume_flow": 5,
+  "volume_flow": 10,
   "volatility": 5,
   "session": 5,
   "news": 10
  },
  "candidate": "LONG",
- "decision": "WAIT",
- "headline": "Wait",
- "quality": "B+",
+ "decision": "LONG",
+ "headline": "Long setup confirmed",
+ "quality": "A",
  "setup": "range",
  "range": {
   "lo": 3753.4,
@@ -715,14 +715,33 @@
  },
  "mode": "active",
  "min_score": 85,
- "plan": null,
+ "plan": {
+  "entry": 3759.19,
+  "sl": 3753.25,
+  "tp1": 3765.13,
+  "tp2": 3796.88,
+  "tp2_name": "opposite edge of the range",
+  "rr": "1:1 (all out at target)",
+  "be": 3763.35,
+  "risk_pct": 0.5,
+  "size": {
+   "risk_cash": 37.0,
+   "oz": 6.23,
+   "lots_std": 0.06,
+   "lots": 6.23,
+   "unit": "oz (eToro units)"
+  },
+  "max_entry": 3760.67,
+  "valid_until": "2026-12-07T13:35:29.277668+00:00",
+  "valid_until_dubai": "17:35",
+  "live_src": "eToro"
+ },
  "why": [
-  "Range setup score 83/100 is below the 85 minimum",
   "Range trade: range low 3753.40 tested, then displacement",
   "Gold has ranged 3753.40\u20133797.72 (tested 3\u00d7 low, 3\u00d7 high); target is the top of the range",
-  "RSI7 56, M15 ADX 23, M5 structure has turned"
+  "RSI7 54, M15 ADX 23, M5 structure has turned"
  ],
- "invalidation": null,
+ "invalidation": "Trade through 3753.25 (beyond the range low test), or a 15-minute close below the range edge (3753.40) before TP1.",
  "levels": [
   {
    "name": "H1 swing high",
@@ -822,17 +841,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796604600,
-   "o": 3807.57,
-   "h": 3811.96,
-   "l": 3806.69,
-   "c": 3810.64,
-   "e20": 3810.11,
-   "e50": 3803.81,
-   "vw": 3810.31,
-   "dl": 175.0
-  },
   {
    "t": 1796604900,
    "o": 3810.64,
@@ -2458,8 +2466,8 @@
    "c": 3762.7,
    "e20": 3762.19,
    "e50": 3767.67,
-   "vw": 3778.21,
-   "dl": 0.0
+   "vw": 3778.13,
+   "dl": 210.0
   },
   {
    "t": 1796649300,
@@ -2469,8 +2477,19 @@
    "c": 3762.58,
    "e20": 3762.22,
    "e50": 3767.47,
-   "vw": 3778.21,
+   "vw": 3778.13,
    "dl": 0.0
+  },
+  {
+   "t": 1796649600,
+   "o": 3762.81,
+   "h": 3765.28,
+   "l": 3760.32,
+   "c": 3762.03,
+   "e20": 3762.21,
+   "e50": 3767.25,
+   "vw": 3778.13,
+   "dl": -0.0
   }
  ],
  "journal": {
@@ -2536,6 +2555,25 @@
   }
  },
  "recent_signals": [
+  {
+   "time_utc": "2026-12-07T13:25:29.277668+00:00",
+   "dubai": "Mon 07 Dec 2026, 17:25",
+   "session": "London/NY overlap",
+   "direction": "LONG",
+   "entry": 3759.19,
+   "sl": 3753.25,
+   "tp1": 3765.13,
+   "tp2": 3796.88,
+   "rr": 6.35,
+   "score": 88,
+   "risk_pct": 0.5,
+   "regime": "Transition",
+   "reason": "Range trade: range low 3753.40 tested, then displacement; Gold has ranged 3753.40\u20133797.72 (tested 3\u00d7 low, 3\u00d7 high); target is the top of the range; RSI7 54, M15 ADX 23, M5 structure has turned",
+   "status": "open",
+   "tp1_hit": false,
+   "mgmt": "1R_be07",
+   "setup": "range"
+  },
   {
    "time_utc": "2026-12-01T09:45:32.522230+00:00",
    "dubai": "Tue 01 Dec 2026, 13:45",
@@ -2735,28 +2773,6 @@
    "result": "Loss",
    "r": -1.0,
    "closed_utc": "2026-11-18T13:30:00+00:00"
-  },
-  {
-   "time_utc": "2026-11-18T10:45:41.182472+00:00",
-   "dubai": "Wed 18 Nov 2026, 14:45",
-   "session": "London",
-   "direction": "SHORT",
-   "entry": 3769.3,
-   "sl": 3776.5,
-   "tp1": 3762.1,
-   "tp2": 3757.43,
-   "rr": 1.65,
-   "score": 88,
-   "risk_pct": 0.5,
-   "regime": "Breakout",
-   "reason": "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP; M5 bearish BOS through 3764.81; H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-   "status": "closed",
-   "tp1_hit": false,
-   "mgmt": "1R_be07",
-   "setup": "trend",
-   "result": "Win",
-   "r": 1.0,
-   "closed_utc": "2026-11-18T11:10:00+00:00"
   }
  ]
 }
