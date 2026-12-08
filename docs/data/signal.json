@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-08T09:00:47.954152+00:00",
- "dubai_time": "Tue 08 Dec 2026, 13:00",
+ "generated_utc": "2026-12-08T09:10:35.979439+00:00",
+ "dubai_time": "Tue 08 Dec 2026, 13:10",
  "session": "London",
- "price": 3775.41,
+ "price": 3776.72,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-08T08:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-08T09:05:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3780.63,
+  "value": 3780.48,
   "side": "Choppy",
   "crosses_2h": 5,
   "volume_weighted": true
  },
- "rsi7": 34.0,
- "rsi14": 40.3,
+ "rsi7": 43.6,
+ "rsi14": 44.0,
  "adx14": {
-  "M5": 13.4,
+  "M5": 12.1,
   "M15": 10.6
  },
  "atr14": {
-  "M5": 4.26,
+  "M5": 4.35,
   "M15": 7.94,
   "percentile": 62
  },
- "volume": "RVOL 2.25\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 2.76\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -75,7 +75,7 @@
   "developing": {
    "poc": 3783.25,
    "vah": 3788.0,
-   "val": 3775.5,
+   "val": 3775.0,
    "bins": [
     [
      3760.75,
@@ -175,51 +175,51 @@
     ],
     [
      3772.75,
-     316.9
+     383.1
     ],
     [
      3773.25,
-     410.3
+     476.5
     ],
     [
      3773.75,
-     420.7
+     507.5
     ],
     [
      3774.25,
-     408.9
+     495.7
     ],
     [
      3774.75,
-     474.6
+     561.4
     ],
     [
      3775.25,
-     470.5
+     557.2
     ],
     [
      3775.75,
-     594.8
+     681.5
     ],
     [
      3776.25,
-     639.9
+     726.6
     ],
     [
      3776.75,
-     696.0
+     716.5
     ],
     [
      3777.25,
-     742.1
+     762.6
     ],
     [
      3777.75,
-     815.2
+     835.7
     ],
     [
      3778.25,
-     724.1
+     744.6
     ],
     [
      3778.75,
@@ -355,17 +355,17 @@
     ]
    ]
   },
-  "context": "Price inside value, no edge from the profile"
+  "context": "Selling right above a POC/VAL (demand below)"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.367,
-  "session_delta": -1350.0,
-  "session_slope": -571.0,
+  "leg_ratio": -0.306,
+  "session_delta": -1167.0,
+  "session_slope": -286.0,
   "divergence": null,
   "absorption": null
  },
- "liquidity_event": "M15 swing low 3773.38 swept (sell-side), rejection wick",
+ "liquidity_event": "M15 swing low 3773.38 swept (sell-side), displacement",
  "bos_choch": "M5 BOS bearish through 3776.23 at 12:45",
  "news": {
   "risk": "Low",
@@ -404,14 +404,14 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3776.19 / buy 3776.47 (spread $0.28)",
- "score": 60,
+ "spread": "eToro now: sell 3775.72 / buy 3775.92 (spread $0.20)",
+ "score": 65,
  "score_parts": {
   "structure": 18,
-  "liquidity": 0,
-  "momentum": 7,
+  "liquidity": 7,
+  "momentum": 6,
   "vwap": 5,
-  "volume_flow": 11,
+  "volume_flow": 10,
   "volatility": 5,
   "session": 4,
   "news": 10
@@ -427,7 +427,7 @@
  "plan": null,
  "why": [
   "MARKET CHOP \u2014 ADX weak, VWAP crossed 5\u00d7 in 2h",
-  "Setup score would be 60/100 (not tradable while blocked)"
+  "Setup score would be 65/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -529,28 +529,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796671800,
-   "o": 3763.92,
-   "h": 3766.41,
-   "l": 3763.69,
-   "c": 3764.51,
-   "e20": 3761.28,
-   "e50": 3760.96,
-   "vw": 3772.25,
-   "dl": -98.0
-  },
-  {
-   "t": 1796672100,
-   "o": 3764.46,
-   "h": 3765.58,
-   "l": 3762.35,
-   "c": 3763.3,
-   "e20": 3761.47,
-   "e50": 3761.06,
-   "vw": 3772.25,
-   "dl": -44.0
-  },
   {
    "t": 1796672400,
    "o": 3763.3,
@@ -2165,8 +2143,8 @@
    "c": 3773.99,
    "e20": 3779.85,
    "e50": 3780.47,
-   "vw": 3780.63,
-   "dl": -0.0
+   "vw": 3780.59,
+   "dl": -164.0
   },
   {
    "t": 1796720100,
@@ -2176,7 +2154,29 @@
    "c": 3775.41,
    "e20": 3779.43,
    "e50": 3780.27,
-   "vw": 3780.63,
+   "vw": 3780.48,
+   "dl": 346.0
+  },
+  {
+   "t": 1796720400,
+   "o": 3775.3,
+   "h": 3779.92,
+   "l": 3774.08,
+   "c": 3775.02,
+   "e20": 3779.01,
+   "e50": 3780.06,
+   "vw": 3780.48,
+   "dl": -0.0
+  },
+  {
+   "t": 1796720700,
+   "o": 3775.02,
+   "h": 3777.57,
+   "l": 3773.5,
+   "c": 3776.72,
+   "e20": 3778.79,
+   "e50": 3779.93,
+   "vw": 3780.48,
    "dl": 0.0
   }
  ],
