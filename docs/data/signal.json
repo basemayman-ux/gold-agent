@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-08T12:00:58.751181+00:00",
- "dubai_time": "Tue 08 Dec 2026, 16:00",
+ "generated_utc": "2026-12-08T12:10:47.253477+00:00",
+ "dubai_time": "Tue 08 Dec 2026, 16:10",
  "session": "London/NY overlap",
- "price": 3783.11,
+ "price": 3779.29,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 1.0,
- "last_bar_utc": "2026-12-08T11:55:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-08T12:05:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,19 +42,19 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3780.45,
+  "value": 3780.48,
   "side": "Choppy",
-  "crosses_2h": 4,
+  "crosses_2h": 5,
   "volume_weighted": true
  },
- "rsi7": 52.4,
- "rsi14": 52.5,
+ "rsi7": 35.4,
+ "rsi14": 44.0,
  "adx14": {
-  "M5": 11.2,
+  "M5": 10.9,
   "M15": 7.4
  },
  "atr14": {
-  "M5": 3.45,
+  "M5": 3.46,
   "M15": 6.89,
   "percentile": 53
  },
@@ -251,27 +251,27 @@
     ],
     [
      3782.25,
-     1441.0
+     1488.7
     ],
     [
      3782.75,
-     1364.9
+     1428.0
     ],
     [
      3783.25,
-     1328.8
+     1391.9
     ],
     [
      3783.75,
-     1338.6
+     1401.6
     ],
     [
      3784.25,
-     1281.1
+     1344.2
     ],
     [
      3784.75,
-     1185.6
+     1248.7
     ],
     [
      3785.25,
@@ -399,7 +399,7 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3782.29 / buy 3782.49 (spread $0.20)",
+ "spread": "eToro now: sell 3778.94 / buy 3779.14 (spread $0.20)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -413,7 +413,7 @@
  "plan": null,
  "why": [
   "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree",
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 4\u00d7 in 2h"
+  "MARKET CHOP \u2014 ADX weak, VWAP crossed 5\u00d7 in 2h"
  ],
  "invalidation": null,
  "levels": [
@@ -462,7 +462,7 @@
   {
    "name": "Prior VAH",
    "price": 3780.0,
-   "side": "sell",
+   "side": "buy",
    "swept": false
   },
   {
@@ -515,28 +515,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796686200,
-   "o": 3792.21,
-   "h": 3794.59,
-   "l": 3786.44,
-   "c": 3787.52,
-   "e20": 3782.91,
-   "e50": 3775.85,
-   "vw": 3789.61,
-   "dl": -268.0
-  },
-  {
-   "t": 1796686500,
-   "o": 3787.52,
-   "h": 3787.52,
-   "l": 3775.73,
-   "c": 3778.32,
-   "e20": 3782.47,
-   "e50": 3775.95,
-   "vw": 3786.31,
-   "dl": -446.0
-  },
   {
    "t": 1796686800,
    "o": 3778.32,
@@ -2151,8 +2129,8 @@
    "c": 3783.72,
    "e20": 3782.32,
    "e50": 3781.45,
-   "vw": 3780.45,
-   "dl": 0.0
+   "vw": 3780.47,
+   "dl": 44.0
   },
   {
    "t": 1796730900,
@@ -2162,8 +2140,30 @@
    "c": 3783.11,
    "e20": 3782.39,
    "e50": 3781.52,
-   "vw": 3780.45,
+   "vw": 3780.48,
+   "dl": -54.0
+  },
+  {
+   "t": 1796731200,
+   "o": 3783.07,
+   "h": 3783.89,
+   "l": 3779.51,
+   "c": 3779.51,
+   "e20": 3782.12,
+   "e50": 3781.44,
+   "vw": 3780.48,
    "dl": -0.0
+  },
+  {
+   "t": 1796731500,
+   "o": 3779.52,
+   "h": 3780.56,
+   "l": 3777.83,
+   "c": 3779.29,
+   "e20": 3781.85,
+   "e50": 3781.36,
+   "vw": 3780.48,
+   "dl": 0.0
   }
  ],
  "journal": {
