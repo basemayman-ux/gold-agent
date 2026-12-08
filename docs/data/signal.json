@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-08T07:50:42.337087+00:00",
- "dubai_time": "Tue 08 Dec 2026, 11:50",
+ "generated_utc": "2026-12-08T08:00:53.448411+00:00",
+ "dubai_time": "Tue 08 Dec 2026, 12:00",
  "session": "London",
- "price": 3775.56,
+ "price": 3781.41,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-08T07:45:00+00:00",
+ "data_age_min": 0.9,
+ "last_bar_utc": "2026-12-08T07:55:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
   "H4": "Neutral",
   "H1": "Neutral",
-  "M15": "Neutral",
+  "M15": "Bullish",
   "M5": "Bearish"
  },
  "swings": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3780.81,
-  "side": "Below",
+  "value": 3780.72,
+  "side": "Above",
   "crosses_2h": 3,
   "volume_weighted": true
  },
- "rsi7": 23.1,
- "rsi14": 38.0,
+ "rsi7": 50.7,
+ "rsi14": 49.5,
  "adx14": {
-  "M5": 19.2,
-  "M15": 13.2
+  "M5": 17.6,
+  "M15": 12.4
  },
  "atr14": {
-  "M5": 4.18,
-  "M15": 8.2,
-  "percentile": 61
+  "M5": 4.37,
+  "M15": 8.21,
+  "percentile": 63
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -74,8 +74,8 @@
   ],
   "developing": {
    "poc": 3785.75,
-   "vah": 3789.0,
-   "val": 3776.0,
+   "vah": 3788.5,
+   "val": 3775.5,
    "bins": [
     [
      3760.75,
@@ -191,55 +191,55 @@
     ],
     [
      3774.75,
-     350.2
+     390.7
     ],
     [
      3775.25,
-     335.2
+     375.7
     ],
     [
      3775.75,
-     402.3
+     461.2
     ],
     [
      3776.25,
-     402.3
+     461.2
     ],
     [
      3776.75,
-     458.7
+     517.6
     ],
     [
      3777.25,
-     480.8
+     539.7
     ],
     [
      3777.75,
-     581.8
+     640.6
     ],
     [
      3778.25,
-     554.3
+     572.5
     ],
     [
      3778.75,
-     549.1
+     567.4
     ],
     [
      3779.25,
-     534.9
+     553.1
     ],
     [
      3779.75,
-     576.6
+     594.8
     ],
     [
      3780.25,
-     565.5
+     583.7
     ],
     [
      3780.75,
-     581.9
+     600.2
     ],
     [
      3781.25,
@@ -399,7 +399,7 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3776.35 / buy 3776.60 (spread $0.25)",
+ "spread": "eToro now: sell 3779.85 / buy 3780.10 (spread $0.25)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -453,13 +453,19 @@
    "swept": false
   },
   {
-   "name": "Prior VAH",
-   "price": 3780.0,
+   "name": "M15 swing high",
+   "price": 3790.86,
    "side": "buy",
    "swept": false
   },
   {
-   "name": "M15 swing low",
+   "name": "Prior VAH",
+   "price": 3780.0,
+   "side": "sell",
+   "swept": false
+  },
+  {
+   "name": "H1 swing low",
    "price": 3766.48,
    "side": "sell",
    "swept": false
@@ -505,37 +511,9 @@
    "price": 3570.81,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "H1 swing low",
-   "price": 3557.74,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1796667600,
-   "o": 3757.66,
-   "h": 3761.65,
-   "l": 3757.38,
-   "c": 3760.92,
-   "e20": 3756.08,
-   "e50": 3759.49,
-   "vw": 3772.78,
-   "dl": 258.0
-  },
-  {
-   "t": 1796667900,
-   "o": 3760.92,
-   "h": 3762.21,
-   "l": 3759.73,
-   "c": 3760.38,
-   "e20": 3756.49,
-   "e50": 3759.53,
-   "vw": 3772.6,
-   "dl": -788.0
-  },
   {
    "t": 1796668200,
    "o": 3760.39,
@@ -2150,8 +2128,8 @@
    "c": 3775.71,
    "e20": 3782.86,
    "e50": 3781.49,
-   "vw": 3780.81,
-   "dl": -0.0
+   "vw": 3780.78,
+   "dl": -199.0
   },
   {
    "t": 1796715900,
@@ -2161,8 +2139,30 @@
    "c": 3775.56,
    "e20": 3782.17,
    "e50": 3781.26,
-   "vw": 3780.81,
-   "dl": -0.0
+   "vw": 3780.72,
+   "dl": -144.0
+  },
+  {
+   "t": 1796716200,
+   "o": 3775.56,
+   "h": 3778.03,
+   "l": 3775.37,
+   "c": 3777.41,
+   "e20": 3781.72,
+   "e50": 3781.11,
+   "vw": 3780.72,
+   "dl": 0.0
+  },
+  {
+   "t": 1796716500,
+   "o": 3777.21,
+   "h": 3781.72,
+   "l": 3773.38,
+   "c": 3781.41,
+   "e20": 3781.69,
+   "e50": 3781.12,
+   "vw": 3780.72,
+   "dl": 0.0
   }
  ],
  "journal": {
