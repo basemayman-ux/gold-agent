@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-09T05:50:43.471973+00:00",
- "dubai_time": "Wed 09 Dec 2026, 09:50",
+ "generated_utc": "2026-12-09T06:00:50.897045+00:00",
+ "dubai_time": "Wed 09 Dec 2026, 10:00",
  "session": "Asia",
- "price": 3756.62,
+ "price": 3755.53,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-09T05:45:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-09T05:55:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
   "H4": "Neutral",
-  "H1": "Neutral",
-  "M15": "Bullish",
+  "H1": "Bearish",
+  "M15": "Neutral",
   "M5": "Bearish"
  },
  "swings": {
@@ -39,26 +39,26 @@
  },
  "ema20_50": {
   "M5": "EMA20 above EMA50",
-  "M15": "EMA20 above EMA50"
+  "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3761.6,
+  "value": 3761.68,
   "side": "Below",
   "crosses_2h": 1,
   "volume_weighted": true
  },
- "rsi7": 23.4,
- "rsi14": 33.6,
+ "rsi7": 24.3,
+ "rsi14": 33.4,
  "adx14": {
-  "M5": 25.8,
-  "M15": 19.3
+  "M5": 26.4,
+  "M15": 19.6
  },
  "atr14": {
-  "M5": 5.07,
+  "M5": 4.78,
   "M15": 9.58,
-  "percentile": 71
+  "percentile": 64
  },
- "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 2.90\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,7 +69,7 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3754.25,
-   "vah": 3771.0,
+   "vah": 3770.5,
    "val": 3742.0,
    "bins": [
     [
@@ -230,119 +230,119 @@
     ],
     [
      3756.25,
-     392.9
+     426.6
     ],
     [
      3756.75,
-     332.2
+     365.8
     ],
     [
      3757.25,
-     270.3
+     303.9
     ],
     [
      3757.75,
-     247.5
+     281.1
     ],
     [
      3758.25,
-     247.5
+     281.1
     ],
     [
      3758.75,
-     247.5
+     281.1
     ],
     [
      3759.25,
-     189.8
+     223.4
     ],
     [
      3759.75,
-     212.1
+     245.8
     ],
     [
      3760.25,
-     182.6
+     216.3
     ],
     [
      3760.75,
-     196.1
+     229.7
     ],
     [
      3761.25,
-     206.8
+     297.5
     ],
     [
      3761.75,
-     320.1
+     410.8
     ],
     [
      3762.25,
-     292.1
+     382.8
     ],
     [
      3762.75,
-     330.7
+     421.4
     ],
     [
      3763.25,
-     330.7
+     421.4
     ],
     [
      3763.75,
-     330.7
+     421.4
     ],
     [
      3764.25,
-     330.7
+     421.4
     ],
     [
      3764.75,
-     318.0
+     375.1
     ],
     [
      3765.25,
-     353.5
+     410.6
     ],
     [
      3765.75,
-     353.5
+     410.6
     ],
     [
      3766.25,
-     331.8
+     388.9
     ],
     [
      3766.75,
-     288.9
+     345.9
     ],
     [
      3767.25,
-     290.4
+     347.5
     ],
     [
      3767.75,
-     366.7
+     423.7
     ],
     [
      3768.25,
-     407.0
+     464.1
     ],
     [
      3768.75,
-     483.7
+     540.8
     ],
     [
      3769.25,
-     498.3
+     555.3
     ],
     [
      3769.75,
-     513.6
+     570.6
     ],
     [
      3770.25,
-     452.8
+     509.9
     ],
     [
      3770.75,
@@ -458,10 +458,15 @@
     ]
    ]
   },
-  "context": null
+  "context": "Accepted below prior VAL 3769.00 (initiative selling)"
  },
  "orderflow": {
-  "available": true
+  "available": true,
+  "leg_ratio": -0.325,
+  "session_delta": -1689.0,
+  "session_slope": -2359.0,
+  "divergence": null,
+  "absorption": null
  },
  "liquidity_event": "No valid sweep in the last 2.5 hours",
  "bos_choch": "M5 BOS bearish through 3761.57 at 09:45",
@@ -502,10 +507,19 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3756.63 / buy 3756.88 (spread $0.25)",
- "score": 0,
- "score_parts": {},
- "candidate": null,
+ "spread": "eToro now: sell 3756.59 / buy 3756.79 (spread $0.20)",
+ "score": 60,
+ "score_parts": {
+  "structure": 15,
+  "liquidity": 0,
+  "momentum": 7,
+  "vwap": 8,
+  "volume_flow": 14,
+  "volatility": 5,
+  "session": 1,
+  "news": 10
+ },
+ "candidate": "SHORT",
  "decision": "NO TRADE",
  "headline": "No trade",
  "quality": "NO TRADE",
@@ -515,7 +529,12 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree"
+  "No liquidity sweep or clean continuation setup",
+  "M5 bearish BOS through 3761.57",
+  "H4 neutral (Price crossed H4 EMA200 5\u00d7 in 30 bars (transition)), H1 bearish, M15 neutral",
+  "RSI7 24, RSI14 33, M15 ADX 20, RVOL 2.9\u00d7",
+  "Profile & flow: Accepted below prior VAL 3769.00 (initiative selling); setup-leg delta -0.33",
+  "Weak components: liquidity, session"
  ],
  "invalidation": null,
  "levels": [
@@ -586,7 +605,7 @@
    "swept": true
   },
   {
-   "name": "M15 swing low",
+   "name": "H1 swing low",
    "price": 3736.61,
    "side": "sell",
    "swept": false
@@ -617,28 +636,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796746800,
-   "o": 3775.53,
-   "h": 3781.78,
-   "l": 3775.11,
-   "c": 3780.37,
-   "e20": 3776.63,
-   "e50": 3776.47,
-   "vw": 3779.03,
-   "dl": 272.0
-  },
-  {
-   "t": 1796747100,
-   "o": 3780.35,
-   "h": 3782.39,
-   "l": 3778.74,
-   "c": 3778.95,
-   "e20": 3776.85,
-   "e50": 3776.57,
-   "vw": 3779.03,
-   "dl": -268.0
-  },
   {
    "t": 1796747400,
    "o": 3778.88,
@@ -2253,8 +2250,8 @@
    "c": 3764.38,
    "e20": 3771.35,
    "e50": 3768.31,
-   "vw": 3761.6,
-   "dl": -0.0
+   "vw": 3761.73,
+   "dl": -309.0
   },
   {
    "t": 1796795100,
@@ -2264,7 +2261,29 @@
    "c": 3756.62,
    "e20": 3769.95,
    "e50": 3767.85,
-   "vw": 3761.6,
+   "vw": 3761.68,
+   "dl": -529.0
+  },
+  {
+   "t": 1796795400,
+   "o": 3756.62,
+   "h": 3757.93,
+   "l": 3755.1,
+   "c": 3757.7,
+   "e20": 3768.78,
+   "e50": 3767.45,
+   "vw": 3761.68,
+   "dl": 0.0
+  },
+  {
+   "t": 1796795700,
+   "o": 3757.7,
+   "h": 3757.99,
+   "l": 3754.89,
+   "c": 3755.53,
+   "e20": 3767.52,
+   "e50": 3766.98,
+   "vw": 3761.68,
    "dl": -0.0
   }
  ],
