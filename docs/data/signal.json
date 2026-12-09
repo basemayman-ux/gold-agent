@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T08:00:45.577501+00:00",
- "dubai_time": "Wed 09 Dec 2026, 12:00",
+ "generated_utc": "2026-12-09T08:10:33.759080+00:00",
+ "dubai_time": "Wed 09 Dec 2026, 12:10",
  "session": "London",
- "price": 3769.34,
+ "price": 3762.79,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-09T07:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-09T08:05:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3760.81,
+  "value": 3761.04,
   "side": "Above",
   "crosses_2h": 1,
   "volume_weighted": true
  },
- "rsi7": 66.2,
- "rsi14": 60.3,
+ "rsi7": 48.5,
+ "rsi14": 50.7,
  "adx14": {
-  "M5": 23.8,
+  "M5": 20.9,
   "M15": 17.8
  },
  "atr14": {
-  "M5": 4.35,
+  "M5": 4.58,
   "M15": 8.5,
-  "percentile": 56
+  "percentile": 62
  },
- "volume": "RVOL 1.26\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.29\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,8 +69,8 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3754.75,
-   "vah": 3771.0,
-   "val": 3747.5,
+   "vah": 3772.0,
+   "val": 3748.0,
    "bins": [
     [
      3736.75,
@@ -334,47 +334,47 @@
     ],
     [
      3769.25,
-     578.8
+     613.7
     ],
     [
      3769.75,
-     594.1
+     629.1
     ],
     [
      3770.25,
-     533.4
+     622.3
     ],
     [
      3770.75,
-     336.5
+     425.4
     ],
     [
      3771.25,
-     293.3
+     382.2
     ],
     [
      3771.75,
-     317.6
+     406.5
     ],
     [
      3772.25,
-     286.4
+     375.3
     ],
     [
      3772.75,
-     182.8
+     271.7
     ],
     [
      3773.25,
-     182.8
+     271.7
     ],
     [
      3773.75,
-     308.0
+     397.0
     ],
     [
      3774.25,
-     326.2
+     361.1
     ],
     [
      3774.75,
@@ -458,13 +458,13 @@
     ]
    ]
   },
-  "context": "Buying right under a POC/VAH (supply overhead)"
+  "context": "Price inside value, no edge from the profile"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": 0.266,
-  "session_delta": -1015.0,
-  "session_slope": 772.0,
+  "leg_ratio": 0.135,
+  "session_delta": -1097.0,
+  "session_slope": 847.0,
   "divergence": null,
   "absorption": null
  },
@@ -507,12 +507,12 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3767.74 / buy 3767.94 (spread $0.20)",
- "score": 62,
+ "spread": "eToro now: sell 3762.13 / buy 3762.33 (spread $0.20)",
+ "score": 67,
  "score_parts": {
   "structure": 21,
-  "liquidity": 0,
-  "momentum": 5,
+  "liquidity": 7,
+  "momentum": 3,
   "vwap": 8,
   "volume_flow": 9,
   "volatility": 5,
@@ -530,7 +530,7 @@
  "plan": null,
  "why": [
   "MARKET CHOP \u2014 ADX weak, EMA20/50 flat",
-  "Setup score would be 62/100 (not tradable while blocked)"
+  "Setup score would be 67/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -585,7 +585,7 @@
   {
    "name": "Prior VAL",
    "price": 3769.0,
-   "side": "sell",
+   "side": "buy",
    "swept": false
   },
   {
@@ -632,28 +632,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796754600,
-   "o": 3772.02,
-   "h": 3772.02,
-   "l": 3767.78,
-   "c": 3768.65,
-   "e20": 3772.49,
-   "e50": 3773.92,
-   "vw": 3778.37,
-   "dl": -341.0
-  },
-  {
-   "t": 1796754900,
-   "o": 3769.08,
-   "h": 3771.08,
-   "l": 3769.01,
-   "c": 3769.26,
-   "e20": 3772.18,
-   "e50": 3773.73,
-   "vw": 3778.35,
-   "dl": -140.0
-  },
   {
    "t": 1796755200,
    "o": 3769.25,
@@ -2268,8 +2246,8 @@
    "c": 3773.33,
    "e20": 3761.8,
    "e50": 3762.37,
-   "vw": 3760.81,
-   "dl": 0.0
+   "vw": 3760.94,
+   "dl": 282.0
   },
   {
    "t": 1796802900,
@@ -2279,8 +2257,30 @@
    "c": 3769.34,
    "e20": 3762.52,
    "e50": 3762.64,
-   "vw": 3760.81,
+   "vw": 3761.04,
+   "dl": -364.0
+  },
+  {
+   "t": 1796803200,
+   "o": 3769.34,
+   "h": 3769.34,
+   "l": 3761.13,
+   "c": 3761.51,
+   "e20": 3762.42,
+   "e50": 3762.6,
+   "vw": 3761.04,
    "dl": -0.0
+  },
+  {
+   "t": 1796803500,
+   "o": 3761.43,
+   "h": 3763.5,
+   "l": 3759.49,
+   "c": 3762.79,
+   "e20": 3762.46,
+   "e50": 3762.6,
+   "vw": 3761.04,
+   "dl": 0.0
   }
  ],
  "journal": {
