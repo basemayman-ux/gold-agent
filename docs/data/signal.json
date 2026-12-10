@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-10T12:20:33.664815+00:00",
- "dubai_time": "Thu 10 Dec 2026, 16:20",
+ "generated_utc": "2026-12-10T12:30:43.027526+00:00",
+ "dubai_time": "Thu 10 Dec 2026, 16:30",
  "session": "London/NY overlap",
- "price": 3785.03,
+ "price": 3786.94,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-10T12:15:00+00:00",
+ "data_age_min": 0.7,
+ "last_bar_utc": "2026-12-10T12:25:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
   "H4": "Neutral",
   "H1": "Bullish",
-  "M15": "Neutral",
+  "M15": "Bullish",
   "M5": "Neutral"
  },
  "swings": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3783.5,
+  "value": 3783.46,
   "side": "Choppy",
   "crosses_2h": 5,
   "volume_weighted": true
  },
- "rsi7": 63.7,
- "rsi14": 60.1,
+ "rsi7": 67.2,
+ "rsi14": 62.1,
  "adx14": {
-  "M5": 21.2,
-  "M15": 13.2
+  "M5": 22.8,
+  "M15": 13.4
  },
  "atr14": {
-  "M5": 5.0,
-  "M15": 9.43,
-  "percentile": 49
+  "M5": 4.9,
+  "M15": 9.87,
+  "percentile": 45
  },
- "volume": "RVOL 1.05\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.38\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,7 +69,7 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3763.25,
-   "vah": 3789.0,
+   "vah": 3788.5,
    "val": 3758.5,
    "bins": [
     [
@@ -230,99 +230,99 @@
     ],
     [
      3773.75,
-     710.2
+     739.5
     ],
     [
      3774.25,
-     637.3
+     666.6
     ],
     [
      3774.75,
-     684.1
+     713.3
     ],
     [
      3775.25,
-     542.7
+     589.5
     ],
     [
      3775.75,
-     517.7
+     564.5
     ],
     [
      3776.25,
-     517.5
+     564.3
     ],
     [
      3776.75,
-     553.8
+     600.6
     ],
     [
      3777.25,
-     562.1
+     608.9
     ],
     [
      3777.75,
-     571.4
+     588.9
     ],
     [
      3778.25,
-     620.9
+     638.5
     ],
     [
      3778.75,
-     645.0
+     662.5
     ],
     [
      3779.25,
-     662.1
+     679.6
     ],
     [
      3779.75,
-     651.1
+     668.6
     ],
     [
      3780.25,
-     766.1
+     783.6
     ],
     [
      3780.75,
-     726.3
+     743.8
     ],
     [
      3781.25,
-     792.1
+     809.7
     ],
     [
      3781.75,
-     704.9
+     722.4
     ],
     [
      3782.25,
-     828.4
+     845.9
     ],
     [
      3782.75,
-     854.6
+     872.1
     ],
     [
      3783.25,
-     801.4
+     818.9
     ],
     [
      3783.75,
-     799.4
+     816.9
     ],
     [
      3784.25,
-     771.9
+     789.4
     ],
     [
      3784.75,
-     725.6
+     743.1
     ],
     [
      3785.25,
-     754.7
+     772.3
     ],
     [
      3785.75,
@@ -782,17 +782,17 @@
     ]
    ]
   },
-  "context": "Price inside value, no edge from the profile"
+  "context": "Buying right under a POC/VAH (supply overhead)"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.354,
-  "session_delta": -6712.0,
-  "session_slope": -584.0,
+  "leg_ratio": 0.202,
+  "session_delta": -6364.0,
+  "session_slope": 62.0,
   "divergence": null,
   "absorption": null
  },
- "liquidity_event": "M15 swing high 3786.05 swept (buy-side), rejection wick",
+ "liquidity_event": "London high 3789.96 swept (buy-side), rejection wick",
  "bos_choch": "M5 CHOCH bullish through 3783.60 at 16:15",
  "news": {
   "risk": "Medium",
@@ -826,14 +826,14 @@
   ],
   "detail": "Core CPI m/m at 17:30 Dubai (score reduced, not blocked)"
  },
- "spread": "eToro now: sell 3785.63 / buy 3785.83 (spread $0.20)",
- "score": 48,
+ "spread": "eToro now: sell 3789.19 / buy 3789.41 (spread $0.22)",
+ "score": 63,
  "score_parts": {
-  "structure": 18,
-  "liquidity": 0,
+  "structure": 21,
+  "liquidity": 7,
   "momentum": 7,
   "vwap": 5,
-  "volume_flow": 4,
+  "volume_flow": 9,
   "volatility": 5,
   "session": 5,
   "news": 4
@@ -849,7 +849,7 @@
  "plan": null,
  "why": [
   "MARKET CHOP \u2014 ADX weak, VWAP crossed 5\u00d7 in 2h",
-  "Setup score would be 48/100 (not tradable while blocked)"
+  "Setup score would be 63/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -917,7 +917,7 @@
    "name": "London high",
    "price": 3789.96,
    "side": "buy",
-   "swept": false
+   "swept": true
   },
   {
    "name": "Prior POC",
@@ -951,28 +951,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796860200,
-   "o": 3834.21,
-   "h": 3834.4,
-   "l": 3828.42,
-   "c": 3828.87,
-   "e20": 3827.62,
-   "e50": 3812.2,
-   "vw": 3828.51,
-   "dl": -388.0
-  },
-  {
-   "t": 1796860500,
-   "o": 3828.67,
-   "h": 3829.47,
-   "l": 3823.04,
-   "c": 3823.04,
-   "e20": 3827.18,
-   "e50": 3812.63,
-   "vw": 3828.3,
-   "dl": -309.0
-  },
   {
    "t": 1796860800,
    "o": 3823.21,
@@ -2587,8 +2565,8 @@
    "c": 3775.55,
    "e20": 3778.21,
    "e50": 3775.82,
-   "vw": 3783.5,
-   "dl": 0.0
+   "vw": 3783.47,
+   "dl": 8.0
   },
   {
    "t": 1796904900,
@@ -2598,8 +2576,30 @@
    "c": 3785.03,
    "e20": 3778.86,
    "e50": 3776.18,
-   "vw": 3783.5,
+   "vw": 3783.46,
+   "dl": 341.0
+  },
+  {
+   "t": 1796905200,
+   "o": 3785.07,
+   "h": 3788.43,
+   "l": 3784.41,
+   "c": 3786.68,
+   "e20": 3779.6,
+   "e50": 3776.6,
+   "vw": 3783.46,
    "dl": 0.0
+  },
+  {
+   "t": 1796905500,
+   "o": 3786.63,
+   "h": 3791.06,
+   "l": 3786.62,
+   "c": 3786.94,
+   "e20": 3780.3,
+   "e50": 3777.0,
+   "vw": 3783.46,
+   "dl": -0.0
   }
  ],
  "journal": {
