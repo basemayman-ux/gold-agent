@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T05:30:43.537083+00:00",
- "dubai_time": "Thu 10 Dec 2026, 09:30",
+ "generated_utc": "2026-12-10T05:40:43.042507+00:00",
+ "dubai_time": "Thu 10 Dec 2026, 09:40",
  "session": "Asia",
- "price": 3800.7,
+ "price": 3786.61,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.7,
- "last_bar_utc": "2026-12-10T05:25:00+00:00",
+ "last_bar_utc": "2026-12-10T05:35:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3812.57,
+  "value": 3812.29,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 70.4,
- "rsi14": 64.0,
+ "rsi7": 32.5,
+ "rsi14": 44.7,
  "adx14": {
-  "M5": 24.5,
+  "M5": 21.6,
   "M15": 10.5
  },
  "atr14": {
-  "M5": 4.96,
+  "M5": 5.43,
   "M15": 13.01,
-  "percentile": 54
+  "percentile": 66
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -70,7 +70,7 @@
   "developing": {
    "poc": 3818.25,
    "vah": 3841.5,
-   "val": 3804.0,
+   "val": 3803.0,
    "bins": [
     [
      3754.25,
@@ -418,51 +418,51 @@
     ],
     [
      3797.25,
-     88.2
+     100.2
     ],
     [
      3797.75,
-     88.2
+     100.2
     ],
     [
      3798.25,
-     88.2
+     100.2
     ],
     [
      3798.75,
-     88.2
+     100.2
     ],
     [
      3799.25,
-     72.5
+     84.5
     ],
     [
      3799.75,
-     72.5
+     117.0
     ],
     [
      3800.25,
-     72.5
+     117.0
     ],
     [
      3800.75,
-     72.5
+     105.0
     ],
     [
      3801.25,
-     55.9
+     88.5
     ],
     [
      3801.75,
-     123.4
+     156.0
     ],
     [
      3802.25,
-     107.7
+     140.3
     ],
     [
      3802.75,
-     107.7
+     140.3
     ],
     [
      3803.25,
@@ -782,13 +782,13 @@
     ]
    ]
   },
-  "context": "Accepted above prior VAH 3797.00 (initiative buying)"
+  "context": "Buying in the lower half of developing value"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.271,
-  "session_delta": -5009.0,
-  "session_slope": -146.0,
+  "leg_ratio": -0.197,
+  "session_delta": -5030.0,
+  "session_slope": -168.0,
   "divergence": null,
   "absorption": null
  },
@@ -826,14 +826,14 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3793.46 / buy 3793.66 (spread $0.20)",
- "score": 69,
+ "spread": "eToro now: sell 3784.87 / buy 3785.07 (spread $0.20)",
+ "score": 53,
  "score_parts": {
   "structure": 21,
-  "liquidity": 15,
-  "momentum": 9,
+  "liquidity": 7,
+  "momentum": 3,
   "vwap": 3,
-  "volume_flow": 5,
+  "volume_flow": 3,
   "volatility": 5,
   "session": 1,
   "news": 10
@@ -849,7 +849,7 @@
  "plan": null,
  "why": [
   "MARKET CHOP \u2014 ADX weak, EMA20/50 flat",
-  "Setup score would be 69/100 (not tradable while blocked)"
+  "Setup score would be 53/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -904,7 +904,7 @@
   {
    "name": "Prior VAH",
    "price": 3797.0,
-   "side": "sell",
+   "side": "buy",
    "swept": false
   },
   {
@@ -951,28 +951,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796832000,
-   "o": 3798.88,
-   "h": 3800.06,
-   "l": 3789.12,
-   "c": 3790.1,
-   "e20": 3792.4,
-   "e50": 3786.78,
-   "vw": 3775.41,
-   "dl": -649.0
-  },
-  {
-   "t": 1796832300,
-   "o": 3790.1,
-   "h": 3790.25,
-   "l": 3786.61,
-   "c": 3788.09,
-   "e20": 3791.99,
-   "e50": 3786.83,
-   "vw": 3775.48,
-   "dl": -92.0
-  },
   {
    "t": 1796832600,
    "o": 3788.09,
@@ -2587,8 +2565,8 @@
    "c": 3799.66,
    "e20": 3792.24,
    "e50": 3789.98,
-   "vw": 3812.57,
-   "dl": 0.0
+   "vw": 3812.48,
+   "dl": 60.0
   },
   {
    "t": 1796880300,
@@ -2598,7 +2576,29 @@
    "c": 3800.7,
    "e20": 3793.05,
    "e50": 3790.4,
-   "vw": 3812.57,
+   "vw": 3812.29,
+   "dl": -81.0
+  },
+  {
+   "t": 1796880600,
+   "o": 3800.7,
+   "h": 3800.94,
+   "l": 3788.99,
+   "c": 3789.14,
+   "e20": 3792.68,
+   "e50": 3790.36,
+   "vw": 3812.29,
+   "dl": -0.0
+  },
+  {
+   "t": 1796880900,
+   "o": 3789.23,
+   "h": 3791.54,
+   "l": 3786.5,
+   "c": 3786.61,
+   "e20": 3792.1,
+   "e50": 3790.21,
+   "vw": 3812.29,
    "dl": -0.0
   }
  ],
