@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T16:50:38.963417+00:00",
- "dubai_time": "Thu 10 Dec 2026, 20:50",
+ "generated_utc": "2026-12-10T17:00:55.143347+00:00",
+ "dubai_time": "Thu 10 Dec 2026, 21:00",
  "session": "New York",
- "price": 3736.31,
+ "price": 3736.38,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-10T16:45:00+00:00",
+ "data_age_min": 0.9,
+ "last_bar_utc": "2026-12-10T16:55:00+00:00",
  "warnings": [],
  "regime": "High Volatility",
  "bias": {
@@ -29,7 +29,7 @@
    "LL"
   ],
   "M5": [
-   "HH",
+   "LH",
    "LL"
   ]
  },
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3774.76,
+  "value": 3773.96,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 39.6,
- "rsi14": 39.6,
+ "rsi7": 40.5,
+ "rsi14": 40.1,
  "adx14": {
-  "M5": 27.9,
+  "M5": 29.2,
   "M15": 20.9
  },
  "atr14": {
-  "M5": 9.74,
-  "M15": 17.83,
-  "percentile": 92
+  "M5": 9.26,
+  "M15": 17.17,
+  "percentile": 91
  },
  "volume": "RVOL 1.96\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -70,7 +70,7 @@
   "developing": {
    "poc": 3782.75,
    "vah": 3792.0,
-   "val": 3748.0,
+   "val": 3747.0,
    "bins": [
     [
      3725.75,
@@ -118,91 +118,91 @@
     ],
     [
      3731.25,
-     205.1
+     283.5
     ],
     [
      3731.75,
-     205.1
+     283.5
     ],
     [
      3732.25,
-     205.1
+     283.5
     ],
     [
      3732.75,
-     205.1
+     366.1
     ],
     [
      3733.25,
-     205.1
+     366.1
     ],
     [
      3733.75,
-     205.1
+     366.1
     ],
     [
      3734.25,
-     205.1
+     366.1
     ],
     [
      3734.75,
-     307.7
+     468.7
     ],
     [
      3735.25,
-     369.9
+     530.9
     ],
     [
      3735.75,
-     422.6
+     583.6
     ],
     [
      3736.25,
-     461.1
+     622.2
     ],
     [
      3736.75,
-     461.1
+     622.2
     ],
     [
      3737.25,
-     556.1
+     717.2
     ],
     [
      3737.75,
-     556.1
+     717.2
     ],
     [
      3738.25,
-     461.8
+     622.8
     ],
     [
      3738.75,
-     461.8
+     622.8
     ],
     [
      3739.25,
-     461.8
+     540.2
     ],
     [
      3739.75,
-     461.8
+     540.2
     ],
     [
      3740.25,
-     461.8
+     540.2
     ],
     [
      3740.75,
-     514.1
+     592.6
     ],
     [
      3741.25,
-     451.9
+     530.3
     ],
     [
      3741.75,
-     356.9
+     435.3
     ],
     [
      3742.25,
@@ -1014,13 +1014,13 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.396,
-  "session_delta": -21519.0,
-  "session_slope": -2772.0,
+  "leg_ratio": -0.186,
+  "session_delta": -21011.0,
+  "session_slope": -948.0,
   "divergence": null,
   "absorption": null
  },
- "liquidity_event": "M15 swing low 3730.81 swept (sell-side), rejection wick",
+ "liquidity_event": "M15 swing low 3730.81 swept (sell-side), displacement",
  "bos_choch": "M5 BOS bearish through 3734.53 at 20:35",
  "news": {
   "risk": "Low",
@@ -1034,12 +1034,12 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3747.31 / buy 3747.64 (spread $0.33)",
- "score": 69,
+ "spread": "eToro now: sell 3737.67 / buy 3737.88 (spread $0.21)",
+ "score": 70,
  "score_parts": {
   "structure": 21,
   "liquidity": 0,
-  "momentum": 10,
+  "momentum": 11,
   "vwap": 8,
   "volume_flow": 14,
   "volatility": 2,
@@ -1047,30 +1047,25 @@
   "news": 10
  },
  "candidate": "SHORT",
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
+ "decision": "WAIT",
+ "headline": "Wait",
+ "quality": "WATCH",
  "setup": "trend",
  "range": null,
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
+  "Score 70/100 is below the 85 live-trade minimum",
   "No liquidity sweep or clean continuation setup",
   "M5 bearish BOS through 3734.53",
   "H4 neutral (Price crossed H4 EMA200 7\u00d7 in 30 bars (transition)), H1 bearish, M15 bearish",
-  "RSI7 40, RSI14 40, M15 ADX 21, RVOL 2.0\u00d7",
-  "Profile & flow: Accepted below prior VAL 3745.00 (initiative selling); setup-leg delta -0.40",
+  "RSI7 41, RSI14 40, M15 ADX 21, RVOL 2.0\u00d7",
+  "Profile & flow: Accepted below prior VAL 3745.00 (initiative selling); setup-leg delta -0.19",
   "Weak components: liquidity"
  ],
  "invalidation": null,
  "levels": [
-  {
-   "name": "H1 swing high",
-   "price": 3923.03,
-   "side": "buy",
-   "swept": false
-  },
   {
    "name": "H1 swing high",
    "price": 3905.78,
@@ -1114,7 +1109,7 @@
    "swept": false
   },
   {
-   "name": "M15 swing high",
+   "name": "H1 swing high",
    "price": 3831.04,
    "side": "buy",
    "swept": false
@@ -1156,6 +1151,12 @@
    "swept": true
   },
   {
+   "name": "M15 swing high",
+   "price": 3755.75,
+   "side": "buy",
+   "swept": false
+  },
+  {
    "name": "Asian low",
    "price": 3754.28,
    "side": "sell",
@@ -1163,28 +1164,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796876400,
-   "o": 3786.36,
-   "h": 3789.99,
-   "l": 3786.11,
-   "c": 3786.96,
-   "e20": 3782.61,
-   "e50": 3786.47,
-   "vw": 3790.9,
-   "dl": -166.0
-  },
-  {
-   "t": 1796876700,
-   "o": 3787.16,
-   "h": 3788.45,
-   "l": 3785.03,
-   "c": 3785.24,
-   "e20": 3782.86,
-   "e50": 3786.42,
-   "vw": 3790.86,
-   "dl": -179.0
-  },
   {
    "t": 1796877000,
    "o": 3785.22,
@@ -2799,8 +2778,8 @@
    "c": 3737.13,
    "e20": 3746.58,
    "e50": 3758.89,
-   "vw": 3774.76,
-   "dl": 0.0
+   "vw": 3774.27,
+   "dl": 252.0
   },
   {
    "t": 1796921100,
@@ -2810,7 +2789,29 @@
    "c": 3736.31,
    "e20": 3745.6,
    "e50": 3758.0,
-   "vw": 3774.76,
+   "vw": 3773.96,
+   "dl": 256.0
+  },
+  {
+   "t": 1796921400,
+   "o": 3735.22,
+   "h": 3738.37,
+   "l": 3730.05,
+   "c": 3737.96,
+   "e20": 3744.87,
+   "e50": 3757.22,
+   "vw": 3773.96,
+   "dl": 0.0
+  },
+  {
+   "t": 1796921700,
+   "o": 3737.96,
+   "h": 3738.51,
+   "l": 3734.06,
+   "c": 3736.38,
+   "e20": 3744.06,
+   "e50": 3756.4,
+   "vw": 3773.96,
    "dl": 0.0
   }
  ],
