@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-11T14:00:49.139616+00:00",
- "dubai_time": "Fri 11 Dec 2026, 18:00",
+ "generated_utc": "2026-12-11T14:10:35.284594+00:00",
+ "dubai_time": "Fri 11 Dec 2026, 18:10",
  "session": "London/NY overlap",
- "price": 3719.84,
+ "price": 3715.79,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-11T13:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-11T14:05:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3693.85,
+  "value": 3694.06,
   "side": "Above",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 36.1,
- "rsi14": 42.0,
+ "rsi7": 27.7,
+ "rsi14": 37.1,
  "adx14": {
-  "M5": 25.4,
+  "M5": 27.1,
   "M15": 32.6
  },
  "atr14": {
-  "M5": 4.87,
+  "M5": 5.0,
   "M15": 8.95,
-  "percentile": 43
+  "percentile": 47
  },
- "volume": "RVOL 2.31\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.75\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -707,47 +707,47 @@
     ],
     [
      3719.75,
-     531.1
+     562.2
     ],
     [
      3720.25,
-     618.9
+     650.1
     ],
     [
      3720.75,
-     716.9
+     748.0
     ],
     [
      3721.25,
-     760.0
+     791.1
     ],
     [
      3721.75,
-     724.2
+     755.3
     ],
     [
      3722.25,
-     673.1
+     743.5
     ],
     [
      3722.75,
-     631.0
+     701.5
     ],
     [
      3723.25,
-     595.2
+     665.7
     ],
     [
      3723.75,
-     595.2
+     665.7
     ],
     [
      3724.25,
-     538.0
+     577.4
     ],
     [
      3724.75,
-     646.6
+     686.0
     ],
     [
      3725.25,
@@ -879,9 +879,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.041,
-  "session_delta": 1581.0,
-  "session_slope": 1904.0,
+  "leg_ratio": -0.364,
+  "session_delta": 1271.0,
+  "session_slope": 60.0,
   "divergence": null,
   "absorption": null
  },
@@ -899,14 +899,14 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3722.22 / buy 3722.42 (spread $0.20)",
- "score": 59,
+ "spread": "eToro now: sell 3713.02 / buy 3713.22 (spread $0.20)",
+ "score": 69,
  "score_parts": {
   "structure": 18,
-  "liquidity": 0,
+  "liquidity": 7,
   "momentum": 8,
   "vwap": 3,
-  "volume_flow": 10,
+  "volume_flow": 13,
   "volatility": 5,
   "session": 5,
   "news": 10
@@ -921,11 +921,11 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "No liquidity sweep or clean continuation setup",
+  "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
   "M5 bearish BOS through 3720.84",
   "H4 neutral (Price crossed H4 EMA200 5\u00d7 in 30 bars (transition)), H1 bearish, M15 neutral",
-  "RSI7 36, RSI14 42, M15 ADX 33, RVOL 2.3\u00d7",
-  "Profile & flow: Accepted below prior VAL 3727.00 (initiative selling); setup-leg delta -0.04",
+  "RSI7 28, RSI14 37, M15 ADX 33, RVOL 1.8\u00d7",
+  "Profile & flow: Accepted below prior VAL 3727.00 (initiative selling); setup-leg delta -0.36",
   "Weak components: liquidity, vwap"
  ],
  "invalidation": null,
@@ -1028,28 +1028,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1796952600,
-   "o": 3658.94,
-   "h": 3674.35,
-   "l": 3658.94,
-   "c": 3670.09,
-   "e20": 3666.99,
-   "e50": 3678.12,
-   "vw": 3670.09,
-   "dl": 257.0
-  },
-  {
-   "t": 1796952900,
-   "o": 3669.96,
-   "h": 3670.25,
-   "l": 3664.19,
-   "c": 3665.41,
-   "e20": 3666.84,
-   "e50": 3677.62,
-   "vw": 3669.99,
-   "dl": -263.0
-  },
   {
    "t": 1796953200,
    "o": 3665.75,
@@ -2664,8 +2642,8 @@
    "c": 3723.34,
    "e20": 3725.13,
    "e50": 3722.6,
-   "vw": 3693.85,
-   "dl": -0.0
+   "vw": 3693.95,
+   "dl": -31.0
   },
   {
    "t": 1796997300,
@@ -2675,7 +2653,29 @@
    "c": 3719.84,
    "e20": 3724.62,
    "e50": 3722.5,
-   "vw": 3693.85,
+   "vw": 3694.06,
+   "dl": -278.0
+  },
+  {
+   "t": 1796997600,
+   "o": 3719.71,
+   "h": 3723.7,
+   "l": 3718.3,
+   "c": 3718.3,
+   "e20": 3724.02,
+   "e50": 3722.33,
+   "vw": 3694.06,
+   "dl": -0.0
+  },
+  {
+   "t": 1796997900,
+   "o": 3718.27,
+   "h": 3720.59,
+   "l": 3714.41,
+   "c": 3715.79,
+   "e20": 3723.24,
+   "e50": 3722.07,
+   "vw": 3694.06,
    "dl": -0.0
   }
  ],
