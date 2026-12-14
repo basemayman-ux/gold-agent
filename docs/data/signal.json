@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T17:00:53.323668+00:00",
- "dubai_time": "Mon 14 Dec 2026, 21:00",
+ "generated_utc": "2026-12-14T17:10:37.698181+00:00",
+ "dubai_time": "Mon 14 Dec 2026, 21:10",
  "session": "New York",
- "price": 3662.84,
+ "price": 3663.89,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.9,
- "last_bar_utc": "2026-12-14T16:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-14T17:05:00+00:00",
  "warnings": [],
  "regime": "Breakout",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3699.49,
+  "value": 3698.95,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 24.6,
- "rsi14": 31.6,
+ "rsi7": 35.1,
+ "rsi14": 35.4,
  "adx14": {
-  "M5": 38.5,
+  "M5": 38.4,
   "M15": 23.8
  },
  "atr14": {
-  "M5": 5.22,
+  "M5": 5.01,
   "M15": 9.28,
-  "percentile": 85
+  "percentile": 84
  },
  "volume": "RVOL 2.61\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -64,69 +64,69 @@
   "prior": {
    "poc": 3720.75,
    "vah": 3735.0,
-   "val": 3701.0
+   "val": 3701.5
   },
   "naked_pocs": [],
   "developing": {
    "poc": 3705.25,
    "vah": 3716.0,
-   "val": 3676.5,
+   "val": 3675.5,
    "bins": [
     [
      3660.75,
-     0.0
+     56.5
     ],
     [
      3661.25,
-     51.7
+     149.5
     ],
     [
      3661.75,
-     51.7
+     149.5
     ],
     [
      3662.25,
-     182.8
+     280.6
     ],
     [
      3662.75,
-     182.8
+     280.6
     ],
     [
      3663.25,
-     182.8
+     280.6
     ],
     [
      3663.75,
-     241.8
+     339.6
     ],
     [
      3664.25,
-     241.8
+     339.6
     ],
     [
      3664.75,
-     309.5
+     407.3
     ],
     [
      3665.25,
-     309.5
+     366.0
     ],
     [
      3665.75,
-     309.5
+     366.0
     ],
     [
      3666.25,
-     449.6
+     506.1
     ],
     [
      3666.75,
-     390.6
+     447.1
     ],
     [
      3667.25,
-     207.8
+     264.3
     ],
     [
      3667.75,
@@ -770,13 +770,13 @@
     ]
    ]
   },
-  "context": "Accepted below prior VAL 3701.00 (initiative selling)"
+  "context": "Accepted below prior VAL 3701.50 (initiative selling)"
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": 0.024,
-  "session_delta": -7019.0,
-  "session_slope": 595.0,
+  "leg_ratio": 0.15,
+  "session_delta": -7253.0,
+  "session_slope": -27.0,
   "divergence": null,
   "absorption": null
  },
@@ -814,35 +814,35 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3673.88 / buy 3674.28 (spread $0.40)",
- "score": 87,
+ "spread": "eToro now: sell 3674.75 / buy 3675.18 (spread $0.43)",
+ "score": 74,
  "score_parts": {
-  "structure": 22,
-  "liquidity": 20,
-  "momentum": 3,
+  "structure": 25,
+  "liquidity": 0,
+  "momentum": 11,
   "vwap": 8,
-  "volume_flow": 15,
+  "volume_flow": 11,
   "volatility": 5,
   "session": 4,
   "news": 10
  },
- "candidate": "LONG",
+ "candidate": "SHORT",
  "decision": "WAIT",
  "headline": "Wait",
- "quality": "A",
- "setup": "range",
- "range": {
-  "lo": 3664.96,
-  "hi": 3718.01
- },
+ "quality": "WATCH",
+ "setup": "trend",
+ "range": null,
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "H4 trend is bearish, against this range LONG",
-  "Range trade: range low 3664.96 swept, then rejection wick",
-  "Gold has ranged 3664.96\u20133718.01 (tested 3\u00d7 low, 3\u00d7 high); target is the top of the range",
-  "RSI7 25, M15 ADX 24"
+  "Score 74/100 is below the 85 live-trade minimum",
+  "No liquidity sweep or clean continuation setup",
+  "M5 bearish BOS through 3664.96",
+  "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
+  "RSI7 35, RSI14 35, M15 ADX 24, RVOL 2.6\u00d7",
+  "Profile & flow: Accepted below prior VAL 3701.50 (initiative selling); setup-leg delta +0.15",
+  "Weak components: liquidity"
  ],
  "invalidation": null,
  "levels": [
@@ -926,7 +926,7 @@
   },
   {
    "name": "Prior VAL",
-   "price": 3701.0,
+   "price": 3701.5,
    "side": "buy",
    "swept": false
   },
@@ -944,28 +944,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797222600,
-   "o": 3705.19,
-   "h": 3705.56,
-   "l": 3701.57,
-   "c": 3703.19,
-   "e20": 3706.7,
-   "e50": 3713.6,
-   "vw": 3723.7,
-   "dl": -17.0
-  },
-  {
-   "t": 1797222900,
-   "o": 3703.18,
-   "h": 3706.66,
-   "l": 3703.16,
-   "c": 3703.63,
-   "e20": 3706.41,
-   "e50": 3713.21,
-   "vw": 3723.5,
-   "dl": -140.0
-  },
   {
    "t": 1797223200,
    "o": 3703.57,
@@ -2580,8 +2558,8 @@
    "c": 3662.94,
    "e20": 3672.6,
    "e50": 3681.91,
-   "vw": 3699.49,
-   "dl": -0.0
+   "vw": 3699.11,
+   "dl": -212.0
   },
   {
    "t": 1797267300,
@@ -2591,7 +2569,29 @@
    "c": 3662.84,
    "e20": 3671.67,
    "e50": 3681.17,
-   "vw": 3699.49,
+   "vw": 3698.95,
+   "dl": -22.0
+  },
+  {
+   "t": 1797267600,
+   "o": 3662.8,
+   "h": 3667.37,
+   "l": 3662.4,
+   "c": 3665.95,
+   "e20": 3671.13,
+   "e50": 3680.57,
+   "vw": 3698.95,
+   "dl": 0.0
+  },
+  {
+   "t": 1797267900,
+   "o": 3665.95,
+   "h": 3665.95,
+   "l": 3663.48,
+   "c": 3663.89,
+   "e20": 3670.44,
+   "e50": 3679.92,
+   "vw": 3698.95,
    "dl": -0.0
   }
  ],
