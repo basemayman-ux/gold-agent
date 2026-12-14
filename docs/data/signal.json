@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T10:00:46.574913+00:00",
- "dubai_time": "Mon 14 Dec 2026, 14:00",
+ "generated_utc": "2026-12-14T10:05:25.976235+00:00",
+ "dubai_time": "Mon 14 Dec 2026, 14:05",
  "session": "London",
- "price": 3690.24,
+ "price": 3691.6,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-14T09:55:00+00:00",
+ "data_age_min": 0.4,
+ "last_bar_utc": "2026-12-14T10:00:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3714.07,
+  "value": 3713.89,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 37.1,
- "rsi14": 38.9,
+ "rsi7": 44.3,
+ "rsi14": 42.4,
  "adx14": {
-  "M5": 19.0,
+  "M5": 17.7,
   "M15": 19.6
  },
  "atr14": {
-  "M5": 3.71,
+  "M5": 3.79,
   "M15": 6.87,
   "percentile": 62
  },
- "volume": "RVOL 0.90\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.26\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,7 +69,7 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3709.75,
-   "vah": 3735.5,
+   "vah": 3736.0,
    "val": 3698.0,
    "bins": [
     [
@@ -82,51 +82,51 @@
     ],
     [
      3689.25,
-     261.1
+     283.6
     ],
     [
      3689.75,
-     289.6
+     312.0
     ],
     [
      3690.25,
-     289.6
+     312.0
     ],
     [
      3690.75,
-     246.0
+     268.4
     ],
     [
      3691.25,
-     258.5
+     280.9
     ],
     [
      3691.75,
-     323.9
+     346.3
     ],
     [
      3692.25,
-     355.4
+     377.8
     ],
     [
      3692.75,
-     420.0
+     442.4
     ],
     [
      3693.25,
-     361.5
+     383.9
     ],
     [
      3693.75,
-     297.0
+     319.4
     ],
     [
      3694.25,
-     297.0
+     319.4
     ],
     [
      3694.75,
-     313.8
+     336.2
     ],
     [
      3695.25,
@@ -554,9 +554,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": 0.173,
-  "session_delta": -2397.0,
-  "session_slope": 57.0,
+  "leg_ratio": 0.013,
+  "session_delta": -2666.0,
+  "session_slope": -80.0,
   "divergence": null,
   "absorption": null
  },
@@ -594,34 +594,35 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3693.70 / buy 3694.10 (spread $0.40)",
- "score": 64,
+ "spread": "eToro now: sell 3691.38 / buy 3691.78 (spread $0.40)",
+ "score": 76,
  "score_parts": {
   "structure": 25,
-  "liquidity": 0,
+  "liquidity": 7,
   "momentum": 10,
   "vwap": 8,
-  "volume_flow": 2,
+  "volume_flow": 7,
   "volatility": 5,
   "session": 4,
   "news": 10
  },
  "candidate": "SHORT",
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
+ "decision": "WAIT",
+ "headline": "Wait",
+ "quality": "WATCH",
  "setup": "trend",
  "range": null,
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "No liquidity sweep or clean continuation setup",
+  "Score 76/100 is below the 85 live-trade minimum",
+  "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
   "M5 bearish CHOCH through 3691.49",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-  "RSI7 37, RSI14 39, M15 ADX 20, RVOL 0.9\u00d7",
-  "Profile & flow: Price inside value, no edge from the profile; setup-leg delta +0.17",
-  "Weak components: liquidity, volume & flow"
+  "RSI7 44, RSI14 42, M15 ADX 20, RVOL 1.3\u00d7",
+  "Profile & flow: Price inside value, no edge from the profile; setup-leg delta +0.01",
+  "Weak components: liquidity"
  ],
  "invalidation": null,
  "levels": [
@@ -723,17 +724,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797193800,
-   "o": 3724.7,
-   "h": 3725.15,
-   "l": 3723.68,
-   "c": 3723.98,
-   "e20": 3725.58,
-   "e50": 3725.57,
-   "vw": 3724.27,
-   "dl": -0.0
-  },
   {
    "t": 1797194100,
    "o": 3723.98,
@@ -2359,8 +2349,8 @@
    "c": 3689.44,
    "e20": 3694.4,
    "e50": 3699.29,
-   "vw": 3714.07,
-   "dl": -0.0
+   "vw": 3713.89,
+   "dl": -269.0
   },
   {
    "t": 1797242100,
@@ -2370,8 +2360,19 @@
    "c": 3690.24,
    "e20": 3694.0,
    "e50": 3698.94,
-   "vw": 3714.07,
+   "vw": 3713.89,
    "dl": 0.0
+  },
+  {
+   "t": 1797242400,
+   "o": 3690.21,
+   "h": 3694.65,
+   "l": 3689.81,
+   "c": 3691.6,
+   "e20": 3693.77,
+   "e50": 3698.65,
+   "vw": 3713.89,
+   "dl": -0.0
   }
  ],
  "journal": {
