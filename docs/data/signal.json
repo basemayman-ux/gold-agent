@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-16T01:40:47.602641+00:00",
- "dubai_time": "Wed 16 Dec 2026, 05:40",
+ "generated_utc": "2026-12-16T01:50:35.921043+00:00",
+ "dubai_time": "Wed 16 Dec 2026, 05:50",
  "session": "Asia",
- "price": 3688.01,
+ "price": 3685.52,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-16T01:35:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-16T01:45:00+00:00",
  "warnings": [],
- "regime": "Range",
+ "regime": "Transition",
  "bias": {
   "H4": "Bearish",
   "H1": "Neutral",
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "LH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -42,23 +42,23 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3695.85,
+  "value": 3695.2,
   "side": "Choppy",
   "crosses_2h": 4,
   "volume_weighted": true
  },
- "rsi7": 38.8,
- "rsi14": 40.2,
+ "rsi7": 34.5,
+ "rsi14": 37.8,
  "adx14": {
-  "M5": 23.6,
-  "M15": 16.5
+  "M5": 25.8,
+  "M15": 16.6
  },
  "atr14": {
-  "M5": 5.2,
-  "M15": 8.13,
-  "percentile": 87
+  "M5": 5.39,
+  "M15": 7.93,
+  "percentile": 89
  },
- "volume": "RVOL 3.24\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
+ "volume": "RVOL 1.88\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
   "type": "volume",
   "prior": {
@@ -69,56 +69,108 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3696.75,
-   "vah": 3701.5,
+   "vah": 3702.5,
    "val": 3693.0,
    "bins": [
     [
-     3683.75,
+     3677.25,
      0.0
     ],
     [
+     3677.75,
+     0.0
+    ],
+    [
+     3678.25,
+     0.0
+    ],
+    [
+     3678.75,
+     0.0
+    ],
+    [
+     3679.25,
+     0.0
+    ],
+    [
+     3679.75,
+     0.0
+    ],
+    [
+     3680.25,
+     0.0
+    ],
+    [
+     3680.75,
+     0.0
+    ],
+    [
+     3681.25,
+     0.0
+    ],
+    [
+     3681.75,
+     0.0
+    ],
+    [
+     3682.25,
+     0.0
+    ],
+    [
+     3682.75,
+     0.0
+    ],
+    [
+     3683.25,
+     0.0
+    ],
+    [
+     3683.75,
+     29.0
+    ],
+    [
      3684.25,
-     19.6
+     64.1
     ],
     [
      3684.75,
-     19.6
+     64.1
     ],
     [
      3685.25,
-     19.6
+     64.1
     ],
     [
      3685.75,
-     40.4
+     84.9
     ],
     [
      3686.25,
-     52.6
+     97.0
     ],
     [
      3686.75,
-     93.8
+     138.2
     ],
     [
      3687.25,
-     122.3
+     166.7
     ],
     [
      3687.75,
-     122.3
+     166.7
     ],
     [
      3688.25,
-     122.3
+     166.7
     ],
     [
      3688.75,
-     122.3
+     166.7
     ],
     [
      3689.25,
-     61.5
+     105.9
     ],
     [
      3689.75,
@@ -258,9 +310,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.588,
-  "session_delta": -1124.0,
-  "session_slope": -806.0,
+  "leg_ratio": -0.436,
+  "session_delta": -1078.0,
+  "session_slope": -741.0,
   "divergence": null,
   "absorption": null
  },
@@ -288,30 +340,35 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3684.81 / buy 3685.01 (spread $0.20)",
- "score": 60,
+ "spread": "eToro now: sell 3680.94 / buy 3681.14 (spread $0.20)",
+ "score": 73,
  "score_parts": {
   "structure": 20,
-  "liquidity": 0,
-  "momentum": 8,
-  "vwap": 5,
-  "volume_flow": 11,
+  "liquidity": 16,
+  "momentum": 6,
+  "vwap": 8,
+  "volume_flow": 7,
   "volatility": 5,
   "session": 1,
   "news": 10
  },
- "candidate": "SHORT",
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
- "setup": "trend",
- "range": null,
+ "candidate": "LONG",
+ "decision": "WAIT",
+ "headline": "Wait",
+ "quality": "WATCH",
+ "setup": "range",
+ "range": {
+  "lo": 3686.43,
+  "hi": 3726.57
+ },
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 4\u00d7 in 2h",
-  "Setup score would be 60/100 (not tradable while blocked)"
+  "Range setup score 73/100 is below the 85 minimum",
+  "Range trade: range low 3686.43 tested, then rejection wick",
+  "Gold has ranged 3686.43\u20133726.57 (tested 2\u00d7 low, 2\u00d7 high); target is the top of the range",
+  "RSI7 35, M15 ADX 17"
  ],
  "invalidation": null,
  "levels": [
@@ -382,12 +439,6 @@
    "swept": false
   },
   {
-   "name": "M15 swing low",
-   "price": 3684.04,
-   "side": "sell",
-   "swept": false
-  },
-  {
    "name": "Prior VAL",
    "price": 3681.0,
    "side": "sell",
@@ -410,31 +461,15 @@
    "price": 3656.79,
    "side": "sell",
    "swept": false
+  },
+  {
+   "name": "H1 swing low",
+   "price": 3652.99,
+   "side": "sell",
+   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1797336600,
-   "o": 3698.59,
-   "h": 3699.82,
-   "l": 3696.84,
-   "c": 3699.36,
-   "e20": 3698.6,
-   "e50": 3699.7,
-   "vw": 3691.73,
-   "dl": 71.0
-  },
-  {
-   "t": 1797336900,
-   "o": 3699.36,
-   "h": 3700.36,
-   "l": 3698.87,
-   "c": 3699.65,
-   "e20": 3698.7,
-   "e50": 3699.7,
-   "vw": 3691.76,
-   "dl": 6.0
-  },
   {
    "t": 1797337200,
    "o": 3699.65,
@@ -2049,8 +2084,8 @@
    "c": 3686.03,
    "e20": 3693.32,
    "e50": 3698.32,
-   "vw": 3695.85,
-   "dl": -0.0
+   "vw": 3695.39,
+   "dl": -52.0
   },
   {
    "t": 1797384900,
@@ -2060,7 +2095,29 @@
    "c": 3688.01,
    "e20": 3692.81,
    "e50": 3697.91,
-   "vw": 3695.85,
+   "vw": 3695.2,
+   "dl": 98.0
+  },
+  {
+   "t": 1797385200,
+   "o": 3688.18,
+   "h": 3689.04,
+   "l": 3684.86,
+   "c": 3684.93,
+   "e20": 3692.06,
+   "e50": 3697.4,
+   "vw": 3695.2,
+   "dl": -0.0
+  },
+  {
+   "t": 1797385500,
+   "o": 3684.94,
+   "h": 3685.99,
+   "l": 3677.19,
+   "c": 3685.52,
+   "e20": 3691.44,
+   "e50": 3696.94,
+   "vw": 3695.2,
    "dl": 0.0
   }
  ],
