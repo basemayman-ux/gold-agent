@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-18T05:40:41.312589+00:00",
- "dubai_time": "Fri 18 Dec 2026, 09:40",
+ "generated_utc": "2026-12-18T05:50:38.309628+00:00",
+ "dubai_time": "Fri 18 Dec 2026, 09:50",
  "session": "Asia",
- "price": 3673.77,
+ "price": 3675.37,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-18T05:35:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-18T05:45:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "LL"
+   "HL"
   ]
  },
  "ema200": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3689.36,
+  "value": 3688.65,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 44.6,
- "rsi14": 43.4,
+ "rsi7": 53.8,
+ "rsi14": 47.7,
  "adx14": {
-  "M5": 24.7,
-  "M15": 22.8
+  "M5": 22.1,
+  "M15": 22.5
  },
  "atr14": {
-  "M5": 3.1,
-  "M15": 6.48,
-  "percentile": 5
+  "M5": 3.18,
+  "M15": 6.41,
+  "percentile": 7
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -74,8 +74,8 @@
   ],
   "developing": {
    "poc": 3678.25,
-   "vah": 3695.0,
-   "val": 3672.5,
+   "vah": 3694.5,
+   "val": 3671.5,
    "bins": [
     [
      3670.25,
@@ -91,39 +91,39 @@
     ],
     [
      3671.75,
-     39.9
+     91.3
     ],
     [
      3672.25,
-     68.9
+     120.3
     ],
     [
      3672.75,
-     80.1
+     131.6
     ],
     [
      3673.25,
-     116.3
+     231.3
     ],
     [
      3673.75,
-     150.2
+     265.2
     ],
     [
      3674.25,
-     150.2
+     265.2
     ],
     [
      3674.75,
-     192.9
+     307.8
     ],
     [
      3675.25,
-     192.9
+     307.8
     ],
     [
      3675.75,
-     192.9
+     307.8
     ],
     [
      3676.25,
@@ -432,20 +432,35 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3675.01 / buy 3675.21 (spread $0.20)",
- "score": 0,
- "score_parts": {},
- "candidate": null,
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
- "setup": "trend",
- "range": null,
+ "spread": "eToro now: sell 3674.39 / buy 3674.59 (spread $0.20)",
+ "score": 70,
+ "score_parts": {
+  "structure": 22,
+  "liquidity": 16,
+  "momentum": 6,
+  "vwap": 8,
+  "volume_flow": 5,
+  "volatility": 2,
+  "session": 1,
+  "news": 10
+ },
+ "candidate": "LONG",
+ "decision": "WAIT",
+ "headline": "Wait",
+ "quality": "WATCH",
+ "setup": "range",
+ "range": {
+  "lo": 3670.01,
+  "hi": 3712.42
+ },
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree"
+  "Range setup score 70/100 is below the 85 minimum",
+  "Range trade: range low 3670.01 tested, then rejection wick",
+  "Gold has ranged 3670.01\u20133712.42 (tested 3\u00d7 low, 2\u00d7 high); target is the top of the range",
+  "RSI7 54, M15 ADX 23"
  ],
  "invalidation": null,
  "levels": [
@@ -510,6 +525,12 @@
    "swept": false
   },
   {
+   "name": "M15 swing low",
+   "price": 3670.01,
+   "side": "sell",
+   "swept": false
+  },
+  {
    "name": "Prior VAL",
    "price": 3662.0,
    "side": "sell",
@@ -538,37 +559,9 @@
    "price": 3614.86,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "H1 swing low",
-   "price": 3613.64,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1797523800,
-   "o": 3672.14,
-   "h": 3675.36,
-   "l": 3671.88,
-   "c": 3675.11,
-   "e20": 3672.62,
-   "e50": 3674.74,
-   "vw": 3675.98,
-   "dl": 350.0
-  },
-  {
-   "t": 1797524100,
-   "o": 3675.11,
-   "h": 3679.41,
-   "l": 3674.97,
-   "c": 3678.57,
-   "e20": 3673.18,
-   "e50": 3674.89,
-   "vw": 3676.0,
-   "dl": 423.0
-  },
   {
    "t": 1797524400,
    "o": 3678.57,
@@ -2183,8 +2176,8 @@
    "c": 3674.75,
    "e20": 3675.42,
    "e50": 3680.69,
-   "vw": 3689.36,
-   "dl": 0.0
+   "vw": 3689.04,
+   "dl": 25.0
   },
   {
    "t": 1797572100,
@@ -2194,8 +2187,30 @@
    "c": 3673.77,
    "e20": 3675.27,
    "e50": 3680.42,
-   "vw": 3689.36,
+   "vw": 3688.65,
+   "dl": -1.0
+  },
+  {
+   "t": 1797572400,
+   "o": 3673.76,
+   "h": 3677.46,
+   "l": 3673.65,
+   "c": 3675.3,
+   "e20": 3675.27,
+   "e50": 3680.22,
+   "vw": 3688.65,
    "dl": -0.0
+  },
+  {
+   "t": 1797572700,
+   "o": 3675.28,
+   "h": 3676.71,
+   "l": 3673.1,
+   "c": 3675.37,
+   "e20": 3675.28,
+   "e50": 3680.03,
+   "vw": 3688.65,
+   "dl": 0.0
   }
  ],
  "journal": {
