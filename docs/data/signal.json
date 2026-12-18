@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-18T06:20:38.613718+00:00",
- "dubai_time": "Fri 18 Dec 2026, 10:20",
+ "generated_utc": "2026-12-18T06:30:36.123172+00:00",
+ "dubai_time": "Fri 18 Dec 2026, 10:30",
  "session": "Asia",
- "price": 3675.31,
+ "price": 3672.26,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.6,
- "last_bar_utc": "2026-12-18T06:15:00+00:00",
+ "last_bar_utc": "2026-12-18T06:25:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3687.64,
+  "value": 3687.42,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 58.1,
- "rsi14": 49.9,
+ "rsi7": 38.4,
+ "rsi14": 42.0,
  "adx14": {
-  "M5": 17.6,
-  "M15": 22.2
+  "M5": 16.3,
+  "M15": 21.7
  },
  "atr14": {
-  "M5": 3.14,
-  "M15": 6.23,
-  "percentile": 5
+  "M5": 3.24,
+  "M15": 6.21,
+  "percentile": 10
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -73,7 +73,7 @@
    }
   ],
   "developing": {
-   "poc": 3678.25,
+   "poc": 3677.25,
    "vah": 3694.0,
    "val": 3671.5,
    "bins": [
@@ -99,43 +99,43 @@
     ],
     [
      3672.75,
-     226.3
+     244.4
     ],
     [
      3673.25,
-     365.2
+     383.4
     ],
     [
      3673.75,
-     456.6
+     499.6
     ],
     [
      3674.25,
-     408.4
+     451.4
     ],
     [
      3674.75,
-     451.1
+     494.1
     ],
     [
      3675.25,
-     429.7
+     472.7
     ],
     [
      3675.75,
-     404.6
+     447.6
     ],
     [
      3676.25,
-     317.9
+     360.9
     ],
     [
      3676.75,
-     514.7
+     539.5
     ],
     [
      3677.25,
-     529.8
+     554.6
     ],
     [
      3677.75,
@@ -432,35 +432,20 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3677.15 / buy 3677.35 (spread $0.20)",
- "score": 70,
- "score_parts": {
-  "structure": 22,
-  "liquidity": 16,
-  "momentum": 8,
-  "vwap": 8,
-  "volume_flow": 3,
-  "volatility": 2,
-  "session": 1,
-  "news": 10
- },
- "candidate": "LONG",
- "decision": "WAIT",
- "headline": "Wait",
- "quality": "WATCH",
- "setup": "range",
- "range": {
-  "lo": 3670.01,
-  "hi": 3712.42
- },
+ "spread": "eToro now: sell 3671.95 / buy 3672.15 (spread $0.20)",
+ "score": 0,
+ "score_parts": {},
+ "candidate": null,
+ "decision": "NO TRADE",
+ "headline": "No trade",
+ "quality": "NO TRADE",
+ "setup": "trend",
+ "range": null,
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "Range setup score 70/100 is below the 85 minimum",
-  "Range trade: range low 3670.01 tested, then displacement",
-  "Gold has ranged 3670.01\u20133712.42 (tested 4\u00d7 low, 2\u00d7 high); target is the top of the range",
-  "RSI7 58, M15 ADX 22"
+  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree"
  ],
  "invalidation": null,
  "levels": [
@@ -562,28 +547,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797526200,
-   "o": 3677.51,
-   "h": 3680.01,
-   "l": 3676.38,
-   "c": 3679.61,
-   "e20": 3675.57,
-   "e50": 3675.6,
-   "vw": 3676.06,
-   "dl": 375.0
-  },
-  {
-   "t": 1797526500,
-   "o": 3679.71,
-   "h": 3680.88,
-   "l": 3678.58,
-   "c": 3680.71,
-   "e20": 3676.06,
-   "e50": 3675.8,
-   "vw": 3676.08,
-   "dl": 381.0
-  },
   {
    "t": 1797526800,
    "o": 3680.66,
@@ -2198,8 +2161,8 @@
    "c": 3675.08,
    "e20": 3674.56,
    "e50": 3678.83,
-   "vw": 3687.64,
-   "dl": 0.0
+   "vw": 3687.54,
+   "dl": 48.0
   },
   {
    "t": 1797574500,
@@ -2209,7 +2172,29 @@
    "c": 3675.31,
    "e20": 3674.63,
    "e50": 3678.69,
-   "vw": 3687.64,
+   "vw": 3687.42,
+   "dl": -8.0
+  },
+  {
+   "t": 1797574800,
+   "o": 3675.35,
+   "h": 3677.92,
+   "l": 3674.76,
+   "c": 3675.99,
+   "e20": 3674.76,
+   "e50": 3678.58,
+   "vw": 3687.42,
+   "dl": -0.0
+  },
+  {
+   "t": 1797575100,
+   "o": 3675.97,
+   "h": 3676.61,
+   "l": 3672.01,
+   "c": 3672.26,
+   "e20": 3674.52,
+   "e50": 3678.34,
+   "vw": 3687.42,
    "dl": -0.0
   }
  ],
