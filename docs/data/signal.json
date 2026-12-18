@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-18T14:20:42.918111+00:00",
- "dubai_time": "Fri 18 Dec 2026, 18:20",
+ "generated_utc": "2026-12-18T14:25:34.565913+00:00",
+ "dubai_time": "Fri 18 Dec 2026, 18:25",
  "session": "London/NY overlap",
- "price": 3639.8,
+ "price": 3642.65,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-18T14:15:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-18T14:20:00+00:00",
  "warnings": [],
  "regime": "Breakout",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3665.57,
+  "value": 3665.34,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 40.3,
- "rsi14": 39.1,
+ "rsi7": 50.4,
+ "rsi14": 44.3,
  "adx14": {
-  "M5": 25.7,
+  "M5": 24.8,
   "M15": 32.9
  },
  "atr14": {
-  "M5": 4.92,
+  "M5": 4.84,
   "M15": 7.06,
-  "percentile": 74
+  "percentile": 72
  },
  "volume": "RVOL 5.11\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -69,7 +69,7 @@
   "naked_pocs": [],
   "developing": {
    "poc": 3650.25,
-   "vah": 3675.5,
+   "vah": 3675.0,
    "val": 3634.0,
    "bins": [
     [
@@ -78,43 +78,43 @@
     ],
     [
      3634.75,
-     220.9
+     268.9
     ],
     [
      3635.25,
-     220.9
+     268.9
     ],
     [
      3635.75,
-     220.9
+     268.9
     ],
     [
      3636.25,
-     220.9
+     268.9
     ],
     [
      3636.75,
-     280.3
+     328.3
     ],
     [
      3637.25,
-     280.3
+     328.3
     ],
     [
      3637.75,
-     429.2
+     477.2
     ],
     [
      3638.25,
-     429.2
+     477.2
     ],
     [
      3638.75,
-     429.2
+     477.2
     ],
     [
      3639.25,
-     340.5
+     388.5
     ],
     [
      3639.75,
@@ -706,9 +706,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.069,
-  "session_delta": -6970.0,
-  "session_slope": -614.0,
+  "leg_ratio": -0.048,
+  "session_delta": -6678.0,
+  "session_slope": 1.0,
   "divergence": false,
   "absorption": false
  },
@@ -720,36 +720,55 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3641.28 / buy 3641.48 (spread $0.20)",
+ "spread": "eToro now: sell 3642.56 / buy 3642.76 (spread $0.20)",
  "score": 89,
  "score_parts": {
   "structure": 25,
-  "liquidity": 12,
-  "momentum": 11,
+  "liquidity": 17,
+  "momentum": 9,
   "vwap": 8,
-  "volume_flow": 13,
+  "volume_flow": 10,
   "volatility": 5,
   "session": 5,
   "news": 10
  },
  "candidate": "SHORT",
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
+ "decision": "SHORT",
+ "headline": "Short setup confirmed",
+ "quality": "A",
  "setup": "trend",
  "range": null,
  "mode": "active",
  "min_score": 85,
- "plan": null,
+ "plan": {
+  "entry": 3642.56,
+  "sl": 3657.13,
+  "tp1": 3627.99,
+  "tp2": 3614.86,
+  "tp2_name": "M15 swing low",
+  "rr": "1:1 (all out at target)",
+  "be": 3632.36,
+  "risk_pct": 0.5,
+  "size": {
+   "risk_cash": 37.0,
+   "oz": 2.53,
+   "lots_std": 0.02,
+   "lots": 2.53,
+   "unit": "oz (eToro units)"
+  },
+  "max_entry": 3638.92,
+  "valid_until": "2026-12-18T14:35:34.565913+00:00",
+  "valid_until_dubai": "18:35",
+  "live_src": "eToro"
+ },
  "why": [
-  "Structural stop is 3.5\u00d7 ATR away, too wide for a scalp",
   "M15 swing high at 3654.95 swept, then rejection wick",
   "M5 bearish BOS through 3651.75",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-  "RSI7 40, RSI14 39, M15 ADX 33, RVOL 5.1\u00d7",
-  "Profile & flow: Accepted below prior VAL 3662.00 (initiative selling); setup-leg delta -0.07"
+  "RSI7 50, RSI14 44, M15 ADX 33, RVOL 5.1\u00d7",
+  "Profile & flow: Accepted below prior VAL 3662.00 (initiative selling); setup-leg delta -0.05"
  ],
- "invalidation": null,
+ "invalidation": "Trade through 3657.13 (beyond the M15 swing high sweep), or an M15 close above the M15 EMA50 (3663.05) before TP1.",
  "levels": [
   {
    "name": "H1 swing high",
@@ -849,17 +868,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797558600,
-   "o": 3707.27,
-   "h": 3707.98,
-   "l": 3703.64,
-   "c": 3705.3,
-   "e20": 3700.34,
-   "e50": 3698.11,
-   "vw": 3695.49,
-   "dl": -58.0
-  },
   {
    "t": 1797558900,
    "o": 3705.29,
@@ -2485,8 +2493,8 @@
    "c": 3638.59,
    "e20": 3645.44,
    "e50": 3650.66,
-   "vw": 3665.57,
-   "dl": 0.0
+   "vw": 3665.34,
+   "dl": 293.0
   },
   {
    "t": 1797603300,
@@ -2496,8 +2504,19 @@
    "c": 3639.8,
    "e20": 3644.91,
    "e50": 3650.23,
-   "vw": 3665.57,
+   "vw": 3665.34,
    "dl": -0.0
+  },
+  {
+   "t": 1797603600,
+   "o": 3639.75,
+   "h": 3643.48,
+   "l": 3639.75,
+   "c": 3642.65,
+   "e20": 3644.69,
+   "e50": 3649.93,
+   "vw": 3665.34,
+   "dl": 0.0
   }
  ],
  "journal": {
@@ -2563,6 +2582,25 @@
   }
  },
  "recent_signals": [
+  {
+   "time_utc": "2026-12-18T14:25:34.565913+00:00",
+   "dubai": "Fri 18 Dec 2026, 18:25",
+   "session": "London/NY overlap",
+   "direction": "SHORT",
+   "entry": 3642.56,
+   "sl": 3657.13,
+   "tp1": 3627.99,
+   "tp2": 3614.86,
+   "rr": 1.9,
+   "score": 89,
+   "risk_pct": 0.5,
+   "regime": "Breakout",
+   "reason": "M15 swing high at 3654.95 swept, then rejection wick; M5 bearish BOS through 3651.75; H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
+   "status": "open",
+   "tp1_hit": false,
+   "mgmt": "1R_be07",
+   "setup": "trend"
+  },
   {
    "time_utc": "2026-12-10T10:15:34.429793+00:00",
    "dubai": "Thu 10 Dec 2026, 14:15",
@@ -2763,28 +2801,6 @@
    "result": "Expired",
    "r": 0.99,
    "closed_utc": "2026-11-24T12:40:00+00:00"
-  },
-  {
-   "time_utc": "2026-11-24T07:00:42.952815+00:00",
-   "dubai": "Tue 24 Nov 2026, 11:00",
-   "session": "London",
-   "direction": "LONG",
-   "entry": 3623.62,
-   "sl": 3611.99,
-   "tp1": 3635.25,
-   "tp2": 3677.23,
-   "rr": 4.61,
-   "score": 92,
-   "risk_pct": 0.5,
-   "regime": "Transition",
-   "reason": "Range trade: range low 3617.15 swept, then displacement; Gold has ranged 3617.15\u20133678.27 (tested 4\u00d7 low, 2\u00d7 high); target is the top of the range; RSI7 44, M15 ADX 19",
-   "status": "closed",
-   "tp1_hit": false,
-   "mgmt": "1R_be07",
-   "setup": "range",
-   "result": "Loss",
-   "r": -1.0,
-   "closed_utc": "2026-11-24T08:25:00+00:00"
   }
  ]
 }
