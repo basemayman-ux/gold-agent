@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-22T23:20:42.850962+00:00",
- "dubai_time": "Wed 23 Dec 2026, 03:20",
+ "generated_utc": "2026-12-22T23:30:45.006355+00:00",
+ "dubai_time": "Wed 23 Dec 2026, 03:30",
  "session": "Late US / off-hours",
- "price": 3604.79,
+ "price": 3607.2,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-22T23:15:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-22T23:25:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
   "H4": "Bearish",
   "H1": "Neutral",
   "M15": "Bullish",
-  "M5": "Neutral"
+  "M5": "Bullish"
  },
  "swings": {
   "H4": [
@@ -29,7 +29,7 @@
    "HL"
   ],
   "M5": [
-   "LH",
+   "HH",
    "LL"
   ]
  },
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3603.57,
-  "side": "Above",
-  "crosses_2h": 3,
+  "value": 3605.45,
+  "side": "Choppy",
+  "crosses_2h": 5,
   "volume_weighted": true
  },
- "rsi7": 65.3,
- "rsi14": 63.9,
+ "rsi7": 71.4,
+ "rsi14": 67.6,
  "adx14": {
-  "M5": 26.1,
-  "M15": 13.0
+  "M5": 29.2,
+  "M15": 14.1
  },
  "atr14": {
-  "M5": 2.63,
-  "M15": 5.36,
-  "percentile": 51
+  "M5": 2.54,
+  "M15": 5.23,
+  "percentile": 48
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -73,9 +73,9 @@
    }
   ],
   "developing": {
-   "poc": 3601.75,
-   "vah": 3604.5,
-   "val": 3601.5,
+   "poc": 3604.75,
+   "vah": 3608.0,
+   "val": 3604.0,
    "bins": [
     [
      3601.25,
@@ -107,35 +107,35 @@
     ],
     [
      3604.75,
-     12.8
+     64.8
     ],
     [
      3605.25,
-     12.8
+     64.8
     ],
     [
      3605.75,
-     12.8
+     64.8
     ],
     [
      3606.25,
-     0.0
+     52.0
     ],
     [
      3606.75,
-     0.0
+     52.0
     ],
     [
      3607.25,
-     0.0
+     52.0
     ],
     [
      3607.75,
-     0.0
+     52.0
     ],
     [
      3608.25,
-     0.0
+     13.0
     ]
    ]
   },
@@ -168,7 +168,7 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3604.93 / buy 3605.13 (spread $0.20)",
+ "spread": "eToro now: sell 3606.38 / buy 3606.58 (spread $0.20)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -182,7 +182,7 @@
  "plan": null,
  "why": [
   "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree",
-  "MARKET CHOP \u2014 ADX weak, EMA20/50 flat"
+  "MARKET CHOP \u2014 ADX weak, VWAP crossed 5\u00d7 in 2h"
  ],
  "invalidation": null,
  "levels": [
@@ -284,28 +284,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797933000,
-   "o": 3589.95,
-   "h": 3590.21,
-   "l": 3587.21,
-   "c": 3588.75,
-   "e20": 3593.47,
-   "e50": 3596.79,
-   "vw": 3606.05,
-   "dl": 7.0
-  },
-  {
-   "t": 1797933300,
-   "o": 3588.75,
-   "h": 3589.55,
-   "l": 3587.02,
-   "c": 3587.27,
-   "e20": 3592.88,
-   "e50": 3596.42,
-   "vw": 3605.93,
-   "dl": -197.0
-  },
   {
    "t": 1797933600,
    "o": 3587.27,
@@ -1920,8 +1898,8 @@
    "c": 3607.82,
    "e20": 3599.16,
    "e50": 3596.47,
-   "vw": 3603.57,
-   "dl": 0.0
+   "vw": 3605.37,
+   "dl": 245.0
   },
   {
    "t": 1797981300,
@@ -1931,8 +1909,30 @@
    "c": 3604.79,
    "e20": 3599.69,
    "e50": 3596.8,
-   "vw": 3603.57,
-   "dl": -0.0
+   "vw": 3605.45,
+   "dl": -94.0
+  },
+  {
+   "t": 1797981600,
+   "o": 3604.77,
+   "h": 3606.6,
+   "l": 3604.54,
+   "c": 3606.02,
+   "e20": 3600.3,
+   "e50": 3597.16,
+   "vw": 3605.45,
+   "dl": 0.0
+  },
+  {
+   "t": 1797981900,
+   "o": 3606.11,
+   "h": 3607.65,
+   "l": 3605.76,
+   "c": 3607.2,
+   "e20": 3600.95,
+   "e50": 3597.55,
+   "vw": 3605.45,
+   "dl": 0.0
   }
  ],
  "journal": {
