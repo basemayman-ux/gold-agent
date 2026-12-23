@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T11:10:39.834852+00:00",
- "dubai_time": "Wed 23 Dec 2026, 15:10",
+ "generated_utc": "2026-12-23T11:20:42.472646+00:00",
+ "dubai_time": "Wed 23 Dec 2026, 15:20",
  "session": "London",
- "price": 3606.98,
+ "price": 3608.53,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.7,
- "last_bar_utc": "2026-12-23T11:05:00+00:00",
+ "last_bar_utc": "2026-12-23T11:15:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -25,8 +25,8 @@
    "LL"
   ],
   "M15": [
-   "HH",
-   "LL"
+   "LH",
+   "HL"
   ],
   "M5": [
    "HH",
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3601.47,
+  "value": 3601.52,
   "side": "Above",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 55.9,
- "rsi14": 54.2,
+ "rsi7": 65.5,
+ "rsi14": 58.3,
  "adx14": {
-  "M5": 13.9,
-  "M15": 22.4
+  "M5": 14.9,
+  "M15": 23.3
  },
  "atr14": {
-  "M5": 2.73,
-  "M15": 5.77,
-  "percentile": 41
+  "M5": 2.65,
+  "M15": 5.62,
+  "percentile": 39
  },
  "volume": "RVOL 3.95\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -68,9 +68,9 @@
   },
   "naked_pocs": [],
   "developing": {
-   "poc": 3605.25,
+   "poc": 3607.25,
    "vah": 3610.5,
-   "val": 3597.5,
+   "val": 3598.0,
    "bins": [
     [
      3582.75,
@@ -258,31 +258,31 @@
     ],
     [
      3605.75,
-     1278.3
+     1317.5
     ],
     [
      3606.25,
-     1217.6
+     1256.8
     ],
     [
      3606.75,
-     1318.6
+     1357.9
     ],
     [
      3607.25,
-     1364.7
+     1403.9
     ],
     [
      3607.75,
-     1188.3
+     1227.6
     ],
     [
      3608.25,
-     974.1
+     993.0
     ],
     [
      3608.75,
-     736.7
+     755.6
     ],
     [
      3609.25,
@@ -327,8 +327,8 @@
  "orderflow": {
   "available": true,
   "leg_ratio": -0.12,
-  "session_delta": -2081.0,
-  "session_slope": -25.0,
+  "session_delta": -2107.0,
+  "session_slope": -46.0,
   "divergence": true,
   "absorption": false
  },
@@ -356,12 +356,12 @@
   ],
   "detail": "Core PCE Price Index m/m at 17:30 Dubai (score reduced, not blocked)"
  },
- "spread": "eToro now: sell 3607.01 / buy 3607.25 (spread $0.24)",
- "score": 63,
+ "spread": "eToro now: sell 3608.16 / buy 3608.37 (spread $0.21)",
+ "score": 62,
  "score_parts": {
   "structure": 17,
   "liquidity": 12,
-  "momentum": 4,
+  "momentum": 3,
   "vwap": 3,
   "volume_flow": 14,
   "volatility": 5,
@@ -380,7 +380,7 @@
  "why": [
   "Asian high at 3612.11 swept, then displacement",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bullish",
-  "RSI7 56, RSI14 54, M15 ADX 22, RVOL 4.0\u00d7",
+  "RSI7 65, RSI14 58, M15 ADX 23, RVOL 4.0\u00d7",
   "Profile & flow: Sweep happened at the value-area high (responsive selling); setup-leg delta -0.12, delta divergence at the sweep",
   "Weak components: momentum, vwap"
  ],
@@ -484,28 +484,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1797975600,
-   "o": 3596.88,
-   "h": 3597.65,
-   "l": 3596.46,
-   "c": 3597.16,
-   "e20": 3596.59,
-   "e50": 3595.01,
-   "vw": 3598.42,
-   "dl": 10.0
-  },
-  {
-   "t": 1797975900,
-   "o": 3597.16,
-   "h": 3598.14,
-   "l": 3597.16,
-   "c": 3597.7,
-   "e20": 3596.7,
-   "e50": 3595.11,
-   "vw": 3598.42,
-   "dl": 21.0
-  },
   {
    "t": 1797976200,
    "o": 3597.79,
@@ -2120,8 +2098,8 @@
    "c": 3607.06,
    "e20": 3605.9,
    "e50": 3603.98,
-   "vw": 3601.47,
-   "dl": 0.0
+   "vw": 3601.49,
+   "dl": 8.0
   },
   {
    "t": 1798023900,
@@ -2131,8 +2109,30 @@
    "c": 3606.98,
    "e20": 3606.01,
    "e50": 3604.1,
-   "vw": 3601.47,
+   "vw": 3601.52,
+   "dl": -34.0
+  },
+  {
+   "t": 1798024200,
+   "o": 3606.97,
+   "h": 3609.71,
+   "l": 3606.79,
+   "c": 3608.07,
+   "e20": 3606.2,
+   "e50": 3604.26,
+   "vw": 3601.52,
    "dl": -0.0
+  },
+  {
+   "t": 1798024500,
+   "o": 3608.07,
+   "h": 3608.82,
+   "l": 3607.34,
+   "c": 3608.53,
+   "e20": 3606.42,
+   "e50": 3604.42,
+   "vw": 3601.52,
+   "dl": 0.0
   }
  ],
  "journal": {
