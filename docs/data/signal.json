@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-24T10:40:39.394325+00:00",
- "dubai_time": "Thu 24 Dec 2026, 14:40",
+ "generated_utc": "2026-12-24T10:50:37.920725+00:00",
+ "dubai_time": "Thu 24 Dec 2026, 14:50",
  "session": "London",
- "price": 3647.04,
+ "price": 3648.32,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-24T10:35:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-24T10:45:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
   "H4": "Bearish",
   "H1": "Bullish",
-  "M15": "Neutral",
+  "M15": "Bearish",
   "M5": "Bearish"
  },
  "swings": {
@@ -25,12 +25,12 @@
    "HL"
   ],
   "M15": [
-   "HH",
+   "LH",
    "HL"
   ],
   "M5": [
    "LH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -38,7 +38,7 @@
   "H1": "above"
  },
  "ema20_50": {
-  "M5": "EMA20 above EMA50",
+  "M5": "EMA20 below EMA50",
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
@@ -47,16 +47,16 @@
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 36.8,
- "rsi14": 39.7,
+ "rsi7": 44.5,
+ "rsi14": 43.4,
  "adx14": {
-  "M5": 22.9,
-  "M15": 42.8
+  "M5": 24.4,
+  "M15": 40.2
  },
  "atr14": {
-  "M5": 2.87,
-  "M15": 5.49,
-  "percentile": 26
+  "M5": 2.8,
+  "M15": 5.46,
+  "percentile": 22
  },
  "volume": "RVOL 1.40\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -549,12 +549,12 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3646.50 / buy 3646.70 (spread $0.20)",
- "score": 63,
+ "spread": "eToro now: sell 3648.41 / buy 3648.61 (spread $0.20)",
+ "score": 67,
  "score_parts": {
-  "structure": 15,
-  "liquidity": 7,
-  "momentum": 5,
+  "structure": 13,
+  "liquidity": 15,
+  "momentum": 3,
   "vwap": 8,
   "volume_flow": 9,
   "volatility": 5,
@@ -572,7 +572,7 @@
  "plan": null,
  "why": [
   "H4 (Bearish) and H1 (Bullish) conflict",
-  "Setup score would be 63/100 (not tradable while blocked)"
+  "Setup score would be 67/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -674,28 +674,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798060200,
-   "o": 3622.56,
-   "h": 3623.45,
-   "l": 3621.7,
-   "c": 3622.62,
-   "e20": 3616.41,
-   "e50": 3609.2,
-   "vw": 3596.32,
-   "dl": 8.0
-  },
-  {
-   "t": 1798060500,
-   "o": 3622.62,
-   "h": 3622.69,
-   "l": 3619.96,
-   "c": 3621.17,
-   "e20": 3616.86,
-   "e50": 3609.66,
-   "vw": 3596.36,
-   "dl": -14.0
-  },
   {
    "t": 1798060800,
    "o": 3621.17,
@@ -2321,6 +2299,28 @@
    "c": 3647.04,
    "e20": 3651.56,
    "e50": 3651.29,
+   "vw": 3625.52,
+   "dl": 0.0
+  },
+  {
+   "t": 1798108800,
+   "o": 3647.04,
+   "h": 3647.15,
+   "l": 3645.65,
+   "c": 3646.33,
+   "e20": 3651.06,
+   "e50": 3651.1,
+   "vw": 3625.52,
+   "dl": -0.0
+  },
+  {
+   "t": 1798109100,
+   "o": 3646.33,
+   "h": 3649.49,
+   "l": 3646.33,
+   "c": 3648.32,
+   "e20": 3650.8,
+   "e50": 3650.99,
    "vw": 3625.52,
    "dl": 0.0
   }
