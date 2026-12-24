@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-24T05:50:37.416453+00:00",
- "dubai_time": "Thu 24 Dec 2026, 09:50",
+ "generated_utc": "2026-12-24T06:01:06.563694+00:00",
+ "dubai_time": "Thu 24 Dec 2026, 10:01",
  "session": "Asia",
- "price": 3645.92,
+ "price": 3648.52,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-24T05:45:00+00:00",
+ "data_age_min": 1.1,
+ "last_bar_utc": "2026-12-24T05:55:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -35,7 +35,7 @@
  },
  "ema200": {
   "H4": "below",
-  "H1": "below"
+  "H1": "above"
  },
  "ema20_50": {
   "M5": "EMA20 above EMA50",
@@ -47,16 +47,16 @@
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 59.9,
- "rsi14": 63.6,
+ "rsi7": 69.3,
+ "rsi14": 67.8,
  "adx14": {
-  "M5": 42.1,
-  "M15": 34.5
+  "M5": 41.4,
+  "M15": 36.2
  },
  "atr14": {
-  "M5": 2.97,
-  "M15": 5.77,
-  "percentile": 37
+  "M5": 3.1,
+  "M15": 5.74,
+  "percentile": 42
  },
  "volume": "RVOL 1.40\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -416,6 +416,18 @@
     [
      3648.75,
      0.0
+    ],
+    [
+     3649.25,
+     0.0
+    ],
+    [
+     3649.75,
+     0.0
+    ],
+    [
+     3650.25,
+     0.0
     ]
    ]
   },
@@ -425,7 +437,7 @@
   "available": true,
   "leg_ratio": -0.258,
   "session_delta": 1179.0,
-  "session_slope": 85.0,
+  "session_slope": 0.0,
   "divergence": null,
   "absorption": null
  },
@@ -437,14 +449,14 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3645.69 / buy 3645.89 (spread $0.20)",
- "score": 61,
+ "spread": "eToro now: sell 3648.33 / buy 3648.53 (spread $0.20)",
+ "score": 63,
  "score_parts": {
-  "structure": 15,
+  "structure": 18,
   "liquidity": 0,
   "momentum": 12,
   "vwap": 8,
-  "volume_flow": 10,
+  "volume_flow": 9,
   "volatility": 5,
   "session": 1,
   "news": 10
@@ -463,7 +475,7 @@
   "M5 bullish BOS through 3645.80",
   "Early trend turn: H1 and M15 turned up before H4 (allowed in active mode)",
   "H4 bearish (Price clearly below H4 EMA200), H1 bullish, M15 bullish",
-  "RSI7 60, RSI14 64, M15 ADX 34, RVOL 1.4\u00d7",
+  "RSI7 69, RSI14 68, M15 ADX 36, RVOL 1.4\u00d7",
   "Profile & flow: Accepted above prior VAH 3611.00 (initiative buying); setup-leg delta -0.26",
   "Weak components: liquidity, session"
  ],
@@ -567,28 +579,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798042800,
-   "o": 3581.01,
-   "h": 3583.38,
-   "l": 3580.3,
-   "c": 3582.93,
-   "e20": 3580.72,
-   "e50": 3586.18,
-   "vw": 3593.4,
-   "dl": 228.0
-  },
-  {
-   "t": 1798043100,
-   "o": 3582.93,
-   "h": 3587.74,
-   "l": 3582.84,
-   "c": 3586.94,
-   "e20": 3581.31,
-   "e50": 3586.21,
-   "vw": 3593.34,
-   "dl": 327.0
-  },
   {
    "t": 1798043400,
    "o": 3586.94,
@@ -2216,6 +2206,28 @@
    "e50": 3635.04,
    "vw": 3625.52,
    "dl": -0.0
+  },
+  {
+   "t": 1798091400,
+   "o": 3645.59,
+   "h": 3647.34,
+   "l": 3644.98,
+   "c": 3646.74,
+   "e20": 3642.54,
+   "e50": 3635.5,
+   "vw": 3625.52,
+   "dl": 0.0
+  },
+  {
+   "t": 1798091700,
+   "o": 3646.74,
+   "h": 3650.32,
+   "l": 3645.05,
+   "c": 3648.52,
+   "e20": 3643.11,
+   "e50": 3636.01,
+   "vw": 3625.52,
+   "dl": 0.0
   }
  ],
  "journal": {
