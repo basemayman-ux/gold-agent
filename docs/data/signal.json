@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-25T16:40:34.900224+00:00",
- "dubai_time": "Fri 25 Dec 2026, 20:40",
+ "generated_utc": "2026-12-25T16:50:34.725887+00:00",
+ "dubai_time": "Fri 25 Dec 2026, 20:50",
  "session": "New York",
  "price": 3638.8,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.6,
- "last_bar_utc": "2026-12-25T16:35:00+00:00",
+ "last_bar_utc": "2026-12-25T16:45:00+00:00",
  "warnings": [],
- "regime": "Range",
+ "regime": "Breakout",
  "bias": {
   "H4": "Bearish",
   "H1": "Bullish",
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3638.43,
+  "value": 3638.75,
   "side": "Choppy",
-  "crosses_2h": 9,
+  "crosses_2h": 8,
   "volume_weighted": true
  },
  "rsi7": 99.1,
  "rsi14": 92.6,
  "adx14": {
-  "M5": 27.1,
-  "M15": 17.4
+  "M5": 31.4,
+  "M15": 19.4
  },
  "atr14": {
   "M5": 0.19,
-  "M15": 0.41,
-  "percentile": 12
+  "M15": 0.46,
+  "percentile": 11
  },
  "volume": "RVOL 1.51\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -92,10 +92,10 @@
   "detail": "No high-impact USD event in the next 3 hours"
  },
  "spread": "eToro now: sell 3638.80 / buy 3648.50 (spread $9.70)",
- "score": 51,
+ "score": 58,
  "score_parts": {
   "structure": 15,
-  "liquidity": 0,
+  "liquidity": 7,
   "momentum": 10,
   "vwap": 5,
   "volume_flow": 5,
@@ -113,8 +113,13 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 9\u00d7 in 2h",
-  "Setup score would be 51/100 (not tradable while blocked)"
+  "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
+  "M5 bullish BOS through 3637.70",
+  "Early trend turn: H1 and M15 turned up before H4 (allowed in active mode)",
+  "H4 bearish (Price clearly below H4 EMA200), H1 bullish, M15 bullish",
+  "RSI7 99, RSI14 93, M15 ADX 19, RVOL 1.5\u00d7",
+  "Profile & flow: Profile unavailable; setup-leg delta -0.01",
+  "Weak components: liquidity, volume & flow"
  ],
  "invalidation": null,
  "levels": [
@@ -216,28 +221,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798171800,
-   "o": 3632.1,
-   "h": 3632.1,
-   "l": 3631.63,
-   "c": 3631.9,
-   "e20": 3632.0,
-   "e50": 3631.97,
-   "vw": 3631.88,
-   "dl": 0.0
-  },
-  {
-   "t": 1798172100,
-   "o": 3631.9,
-   "h": 3632.1,
-   "l": 3631.9,
-   "c": 3632.1,
-   "e20": 3632.01,
-   "e50": 3631.98,
-   "vw": 3632.03,
-   "dl": 0.0
-  },
   {
    "t": 1798172400,
    "o": 3632.1,
@@ -1864,6 +1847,28 @@
    "e20": 3637.38,
    "e50": 3636.56,
    "vw": 3638.43,
+   "dl": 0.0
+  },
+  {
+   "t": 1798216800,
+   "o": 3638.8,
+   "h": 3638.8,
+   "l": 3638.63,
+   "c": 3638.8,
+   "e20": 3637.51,
+   "e50": 3636.64,
+   "vw": 3638.74,
+   "dl": 0.0
+  },
+  {
+   "t": 1798217100,
+   "o": 3638.8,
+   "h": 3638.8,
+   "l": 3638.65,
+   "c": 3638.8,
+   "e20": 3637.64,
+   "e50": 3636.73,
+   "vw": 3638.75,
    "dl": 0.0
   }
  ],
