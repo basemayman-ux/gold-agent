@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-25T07:00:48.302666+00:00",
- "dubai_time": "Fri 25 Dec 2026, 11:00",
+ "generated_utc": "2026-12-25T07:10:37.752687+00:00",
+ "dubai_time": "Fri 25 Dec 2026, 11:10",
  "session": "London",
- "price": 3633.0,
+ "price": 3633.1,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-25T06:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-25T07:05:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3632.93,
+  "value": 3633.1,
   "side": "Choppy",
-  "crosses_2h": 7,
+  "crosses_2h": 8,
   "volume_weighted": true
  },
- "rsi7": 65.3,
- "rsi14": 59.4,
+ "rsi7": 70.7,
+ "rsi14": 62.1,
  "adx14": {
-  "M5": 35.8,
+  "M5": 34.6,
   "M15": 7.8
  },
  "atr14": {
-  "M5": 0.22,
+  "M5": 0.2,
   "M15": 0.66,
-  "percentile": 7
+  "percentile": 6
  },
  "volume": "RVOL 1.51\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -80,10 +80,10 @@
   "leg_ratio": -0.015,
   "session_delta": 0.0,
   "session_slope": 0.0,
-  "divergence": false,
-  "absorption": false
+  "divergence": null,
+  "absorption": null
  },
- "liquidity_event": "M15 swing low 3631.60 swept (sell-side), displacement",
+ "liquidity_event": "No valid sweep in the last 2.5 hours",
  "bos_choch": "M5 CHOCH bullish through 3632.80 at 10:55",
  "news": {
   "risk": "Low",
@@ -92,12 +92,12 @@
   "detail": "No high-impact USD event in the next 3 hours"
  },
  "spread": "eToro now: sell 3633.10 / buy 3642.80 (spread $9.70)",
- "score": 60,
+ "score": 50,
  "score_parts": {
   "structure": 15,
-  "liquidity": 12,
+  "liquidity": 7,
   "momentum": 7,
-  "vwap": 5,
+  "vwap": 0,
   "volume_flow": 5,
   "volatility": 2,
   "session": 4,
@@ -113,8 +113,8 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 7\u00d7 in 2h",
-  "Setup score would be 60/100 (not tradable while blocked)"
+  "MARKET CHOP \u2014 ADX weak, VWAP crossed 8\u00d7 in 2h",
+  "Setup score would be 50/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -216,28 +216,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798131600,
-   "o": 3633.08,
-   "h": 3633.98,
-   "l": 3631.78,
-   "c": 3632.3,
-   "e20": 3634.48,
-   "e50": 3637.73,
-   "vw": 3630.21,
-   "dl": -119.0
-  },
-  {
-   "t": 1798131900,
-   "o": 3632.25,
-   "h": 3633.13,
-   "l": 3631.05,
-   "c": 3632.48,
-   "e20": 3634.29,
-   "e50": 3637.52,
-   "vw": 3630.23,
-   "dl": 77.0
-  },
   {
    "t": 1798132200,
    "o": 3632.48,
@@ -1864,6 +1842,28 @@
    "e20": 3632.8,
    "e50": 3632.56,
    "vw": 3632.93,
+   "dl": 0.0
+  },
+  {
+   "t": 1798182000,
+   "o": 3633.0,
+   "h": 3633.1,
+   "l": 3633.0,
+   "c": 3633.1,
+   "e20": 3632.83,
+   "e50": 3632.58,
+   "vw": 3633.07,
+   "dl": 0.0
+  },
+  {
+   "t": 1798182300,
+   "o": 3633.1,
+   "h": 3633.1,
+   "l": 3633.1,
+   "c": 3633.1,
+   "e20": 3632.85,
+   "e50": 3632.6,
+   "vw": 3633.1,
    "dl": 0.0
   }
  ],
