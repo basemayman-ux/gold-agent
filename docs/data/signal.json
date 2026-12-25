@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-25T09:10:39.261283+00:00",
- "dubai_time": "Fri 25 Dec 2026, 13:10",
+ "generated_utc": "2026-12-25T09:20:33.371542+00:00",
+ "dubai_time": "Fri 25 Dec 2026, 13:20",
  "session": "London",
- "price": 3633.81,
+ "price": 3633.9,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-25T09:05:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-25T09:15:00+00:00",
  "warnings": [],
  "regime": "Range",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3633.81,
+  "value": 3633.9,
   "side": "Choppy",
-  "crosses_2h": 15,
+  "crosses_2h": 14,
   "volume_weighted": true
  },
- "rsi7": 55.5,
- "rsi14": 59.9,
+ "rsi7": 60.4,
+ "rsi14": 62.0,
  "adx14": {
-  "M5": 23.3,
-  "M15": 6.5
+  "M5": 23.5,
+  "M15": 6.1
  },
  "atr14": {
-  "M5": 0.21,
-  "M15": 0.56,
-  "percentile": 9
+  "M5": 0.19,
+  "M15": 0.54,
+  "percentile": 7
  },
  "volume": "RVOL 1.51\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -91,13 +91,13 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3633.81 / buy 3643.60 (spread $9.79)",
- "score": 54,
+ "spread": "eToro now: sell 3633.90 / buy 3643.85 (spread $9.95)",
+ "score": 50,
  "score_parts": {
   "structure": 15,
   "liquidity": 7,
-  "momentum": 6,
-  "vwap": 5,
+  "momentum": 7,
+  "vwap": 0,
   "volume_flow": 5,
   "volatility": 2,
   "session": 4,
@@ -113,8 +113,8 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 15\u00d7 in 2h",
-  "Setup score would be 54/100 (not tradable while blocked)"
+  "MARKET CHOP \u2014 ADX weak, VWAP crossed 14\u00d7 in 2h",
+  "Setup score would be 50/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -192,6 +192,12 @@
   },
   {
    "name": "M15 swing low",
+   "price": 3632.85,
+   "side": "sell",
+   "swept": false
+  },
+  {
+   "name": "M15 swing low",
    "price": 3632.53,
    "side": "sell",
    "swept": false
@@ -207,37 +213,9 @@
    "price": 3631.4,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "H1 swing low",
-   "price": 3627.39,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798141200,
-   "o": 3631.8,
-   "h": 3631.8,
-   "l": 3631.7,
-   "c": 3631.71,
-   "e20": 3632.97,
-   "e50": 3634.53,
-   "vw": 3630.36,
-   "dl": -0.0
-  },
-  {
-   "t": 1798141500,
-   "o": 3631.71,
-   "h": 3631.71,
-   "l": 3631.7,
-   "c": 3631.7,
-   "e20": 3632.85,
-   "e50": 3634.42,
-   "vw": 3630.36,
-   "dl": -0.0
-  },
   {
    "t": 1798141800,
    "o": 3631.7,
@@ -1864,6 +1842,28 @@
    "e20": 3633.61,
    "e50": 3633.2,
    "vw": 3633.81,
+   "dl": 0.0
+  },
+  {
+   "t": 1798189800,
+   "o": 3633.81,
+   "h": 3633.9,
+   "l": 3633.81,
+   "c": 3633.9,
+   "e20": 3633.63,
+   "e50": 3633.23,
+   "vw": 3633.87,
+   "dl": 0.0
+  },
+  {
+   "t": 1798190100,
+   "o": 3633.9,
+   "h": 3633.9,
+   "l": 3633.9,
+   "c": 3633.9,
+   "e20": 3633.66,
+   "e50": 3633.25,
+   "vw": 3633.9,
    "dl": 0.0
   }
  ],
