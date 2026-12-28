@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T05:00:45.939273+00:00",
- "dubai_time": "Mon 28 Dec 2026, 09:00",
+ "generated_utc": "2026-12-28T05:10:45.916282+00:00",
+ "dubai_time": "Mon 28 Dec 2026, 09:10",
  "session": "Asia",
- "price": 3616.72,
+ "price": 3614.57,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.8,
- "last_bar_utc": "2026-12-28T04:55:00+00:00",
+ "last_bar_utc": "2026-12-28T05:05:00+00:00",
  "warnings": [],
  "regime": "High Volatility",
  "bias": {
@@ -43,18 +43,18 @@
  },
  "vwap": {
   "value": 3613.4,
-  "side": "Above",
-  "crosses_2h": 3,
+  "side": "Choppy",
+  "crosses_2h": 5,
   "volume_weighted": true
  },
- "rsi7": 85.6,
- "rsi14": 71.1,
+ "rsi7": 72.0,
+ "rsi14": 65.3,
  "adx14": {
-  "M5": 33.8,
+  "M5": 35.8,
   "M15": 32.8
  },
  "atr14": {
-  "M5": 4.26,
+  "M5": 4.4,
   "M15": 7.85,
   "percentile": 94
  },
@@ -64,7 +64,7 @@
   "prior": {
    "poc": 3633.25,
    "vah": 3638.0,
-   "val": 3628.5
+   "val": 3628.0
   },
   "naked_pocs": [],
   "developing": {
@@ -538,13 +538,13 @@
     ]
    ]
   },
-  "context": "Accepted below prior VAL 3628.50 (initiative selling)"
+  "context": "Accepted below prior VAL 3628.00 (initiative selling)"
  },
  "orderflow": {
   "available": true,
   "leg_ratio": 0.503,
   "session_delta": 1775.0,
-  "session_slope": 1956.0,
+  "session_slope": 1536.0,
   "divergence": null,
   "absorption": null
  },
@@ -562,13 +562,13 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3617.94 / buy 3618.34 (spread $0.40)",
- "score": 69,
+ "spread": "eToro now: sell 3614.14 / buy 3614.54 (spread $0.40)",
+ "score": 68,
  "score_parts": {
   "structure": 25,
   "liquidity": 15,
   "momentum": 5,
-  "vwap": 1,
+  "vwap": 0,
   "volume_flow": 10,
   "volatility": 2,
   "session": 1,
@@ -587,8 +587,8 @@
   "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
   "M5 bearish BOS through 3590.15",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-  "RSI7 86, RSI14 71, M15 ADX 33, RVOL 1.8\u00d7",
-  "Profile & flow: Accepted below prior VAL 3628.50 (initiative selling); setup-leg delta +0.50",
+  "RSI7 72, RSI14 65, M15 ADX 33, RVOL 1.8\u00d7",
+  "Profile & flow: Accepted below prior VAL 3628.00 (initiative selling); setup-leg delta +0.50",
   "Weak components: momentum, vwap, session"
  ],
  "invalidation": null,
@@ -643,7 +643,7 @@
   },
   {
    "name": "Prior VAL",
-   "price": 3628.5,
+   "price": 3628.0,
    "side": "buy",
    "swept": false
   },
@@ -691,28 +691,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798385400,
-   "o": 3640.4,
-   "h": 3640.4,
-   "l": 3640.4,
-   "c": 3640.4,
-   "e20": 3639.97,
-   "e50": 3639.48,
-   "vw": 3640.4,
-   "dl": 0.0
-  },
-  {
-   "t": 1798385700,
-   "o": 3640.4,
-   "h": 3640.4,
-   "l": 3640.4,
-   "c": 3640.4,
-   "e20": 3640.01,
-   "e50": 3639.51,
-   "vw": 3640.4,
-   "dl": 0.0
-  },
   {
    "t": 1798386000,
    "o": 3640.4,
@@ -2338,6 +2316,28 @@
    "c": 3616.72,
    "e20": 3602.22,
    "e50": 3606.42,
+   "vw": 3613.4,
+   "dl": 0.0
+  },
+  {
+   "t": 1798434000,
+   "o": 3616.73,
+   "h": 3618.5,
+   "l": 3612.43,
+   "c": 3612.43,
+   "e20": 3603.19,
+   "e50": 3606.65,
+   "vw": 3613.4,
+   "dl": -0.0
+  },
+  {
+   "t": 1798434300,
+   "o": 3612.1,
+   "h": 3615.37,
+   "l": 3610.85,
+   "c": 3614.57,
+   "e20": 3604.27,
+   "e50": 3606.96,
    "vw": 3613.4,
    "dl": 0.0
   }
