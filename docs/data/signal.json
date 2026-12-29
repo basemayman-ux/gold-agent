@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T13:00:52.075282+00:00",
- "dubai_time": "Tue 29 Dec 2026, 17:00",
+ "generated_utc": "2026-12-29T13:05:30.780528+00:00",
+ "dubai_time": "Tue 29 Dec 2026, 17:05",
  "session": "London/NY overlap",
- "price": 3589.7,
+ "price": 3588.13,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.9,
- "last_bar_utc": "2026-12-29T12:55:00+00:00",
+ "data_age_min": 0.5,
+ "last_bar_utc": "2026-12-29T13:00:00+00:00",
  "warnings": [],
  "regime": "Breakout",
  "bias": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3605.41,
+  "value": 3605.37,
   "side": "Below",
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 46.5,
- "rsi14": 42.3,
+ "rsi7": 39.4,
+ "rsi14": 39.3,
  "adx14": {
-  "M5": 39.8,
+  "M5": 38.7,
   "M15": 37.6
  },
  "atr14": {
-  "M5": 2.85,
+  "M5": 3.0,
   "M15": 5.87,
-  "percentile": 61
+  "percentile": 64
  },
  "volume": "RVOL 1.80\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -70,7 +70,7 @@
   "developing": {
    "poc": 3614.75,
    "vah": 3621.5,
-   "val": 3598.5,
+   "val": 3598.0,
    "bins": [
     [
      3584.25,
@@ -106,27 +106,27 @@
     ],
     [
      3588.25,
-     547.9
+     569.9
     ],
     [
      3588.75,
-     547.9
+     569.9
     ],
     [
      3589.25,
-     645.3
+     667.3
     ],
     [
      3589.75,
-     819.1
+     841.1
     ],
     [
      3590.25,
-     875.8
+     897.8
     ],
     [
      3590.75,
-     951.9
+     973.9
     ],
     [
      3591.25,
@@ -402,9 +402,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": 0.116,
-  "session_delta": -3332.0,
-  "session_slope": 177.0,
+  "leg_ratio": 0.076,
+  "session_delta": -3450.0,
+  "session_slope": -280.0,
   "divergence": null,
   "absorption": null
  },
@@ -422,14 +422,14 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3591.17 / buy 3591.37 (spread $0.20)",
- "score": 71,
+ "spread": "eToro now: sell 3587.75 / buy 3587.98 (spread $0.23)",
+ "score": 80,
  "score_parts": {
   "structure": 25,
-  "liquidity": 0,
-  "momentum": 11,
+  "liquidity": 7,
+  "momentum": 12,
   "vwap": 8,
-  "volume_flow": 7,
+  "volume_flow": 8,
   "volatility": 5,
   "session": 5,
   "news": 10
@@ -437,19 +437,19 @@
  "candidate": "SHORT",
  "decision": "WAIT",
  "headline": "Wait",
- "quality": "WATCH",
+ "quality": "B+",
  "setup": "trend",
  "range": null,
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "Score 71/100 is below the 85 live-trade minimum",
-  "No liquidity sweep or clean continuation setup",
+  "Score 80/100 is below the 85 live-trade minimum",
+  "Structural continuation: M5 BOS followed by a pullback into EMA20/VWAP",
   "M5 bearish BOS through 3588.38",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-  "RSI7 46, RSI14 42, M15 ADX 38, RVOL 1.8\u00d7",
-  "Profile & flow: Price inside value, no edge from the profile; setup-leg delta +0.12",
+  "RSI7 39, RSI14 39, M15 ADX 38, RVOL 1.8\u00d7",
+  "Profile & flow: Price inside value, no edge from the profile; setup-leg delta +0.08",
   "Weak components: liquidity"
  ],
  "invalidation": null,
@@ -552,17 +552,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798504200,
-   "o": 3599.01,
-   "h": 3600.11,
-   "l": 3597.52,
-   "c": 3599.42,
-   "e20": 3600.06,
-   "e50": 3596.49,
-   "vw": 3601.6,
-   "dl": 73.0
-  },
   {
    "t": 1798504500,
    "o": 3599.49,
@@ -2188,8 +2177,8 @@
    "c": 3588.3,
    "e20": 3591.65,
    "e50": 3597.67,
-   "vw": 3605.41,
-   "dl": -0.0
+   "vw": 3605.37,
+   "dl": -119.0
   },
   {
    "t": 1798548900,
@@ -2199,8 +2188,19 @@
    "c": 3589.7,
    "e20": 3591.46,
    "e50": 3597.35,
-   "vw": 3605.41,
+   "vw": 3605.37,
    "dl": 0.0
+  },
+  {
+   "t": 1798549200,
+   "o": 3589.7,
+   "h": 3591.62,
+   "l": 3586.77,
+   "c": 3588.13,
+   "e20": 3591.15,
+   "e50": 3596.99,
+   "vw": 3605.37,
+   "dl": -0.0
   }
  ],
  "journal": {
