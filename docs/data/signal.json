@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-30T10:30:47.292068+00:00",
- "dubai_time": "Wed 30 Dec 2026, 14:30",
+ "generated_utc": "2026-12-30T10:35:39.160508+00:00",
+ "dubai_time": "Wed 30 Dec 2026, 14:35",
  "session": "London",
- "price": 3548.09,
+ "price": 3548.38,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-30T10:25:00+00:00",
+ "data_age_min": 0.7,
+ "last_bar_utc": "2026-12-30T10:30:00+00:00",
  "warnings": [],
  "regime": "Transition",
  "bias": {
@@ -42,19 +42,19 @@
   "M15": "EMA20 below EMA50"
  },
  "vwap": {
-  "value": 3553.56,
+  "value": 3553.55,
   "side": "Below",
   "crosses_2h": 3,
   "volume_weighted": true
  },
- "rsi7": 37.8,
- "rsi14": 36.4,
+ "rsi7": 40.6,
+ "rsi14": 37.6,
  "adx14": {
-  "M5": 24.2,
+  "M5": 25.0,
   "M15": 20.2
  },
  "atr14": {
-  "M5": 2.33,
+  "M5": 2.29,
   "M15": 4.86,
   "percentile": 35
  },
@@ -207,15 +207,15 @@
     ],
     [
      3547.25,
-     380.4
+     410.1
     ],
     [
      3547.75,
-     613.5
+     643.2
     ],
     [
      3548.25,
-     844.4
+     874.1
     ],
     [
      3548.75,
@@ -419,9 +419,9 @@
  },
  "orderflow": {
   "available": true,
-  "leg_ratio": -0.169,
-  "session_delta": 405.0,
-  "session_slope": -362.0,
+  "leg_ratio": -0.202,
+  "session_delta": 347.0,
+  "session_slope": -300.0,
   "divergence": null,
   "absorption": null
  },
@@ -439,35 +439,35 @@
   ],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3548.30 / buy 3548.50 (spread $0.20)",
+ "spread": "eToro now: sell 3548.31 / buy 3548.51 (spread $0.20)",
  "score": 78,
  "score_parts": {
-  "structure": 20,
-  "liquidity": 8,
-  "momentum": 11,
-  "vwap": 6,
-  "volume_flow": 14,
+  "structure": 22,
+  "liquidity": 20,
+  "momentum": 6,
+  "vwap": 8,
+  "volume_flow": 3,
   "volatility": 5,
   "session": 4,
   "news": 10
  },
- "candidate": "SHORT",
+ "candidate": "LONG",
  "decision": "WAIT",
  "headline": "Wait",
  "quality": "WATCH",
- "setup": "trend",
- "range": null,
+ "setup": "range",
+ "range": {
+  "lo": 3546.85,
+  "hi": 3572.53
+ },
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "Score 78/100 is below the 85 live-trade minimum",
-  "No liquidity sweep or clean continuation setup",
-  "M5 bearish BOS through 3549.08",
-  "H1 is in transition; H4, M15 and M5 all agree on the direction",
-  "H4 bearish (Price clearly below H4 EMA200), H1 neutral, M15 bearish",
-  "RSI7 38, RSI14 36, M15 ADX 20, RVOL 1.7\u00d7",
-  "Profile & flow: Accepted below prior VAL 3565.50 (initiative selling); setup-leg delta -0.17"
+  "Range setup score 78/100 is below the 85 minimum",
+  "Range trade: range low 3546.85 swept, then rejection wick",
+  "Gold has ranged 3546.85\u20133572.53 (tested 7\u00d7 low, 2\u00d7 high); target is the top of the range",
+  "RSI7 41, M15 ADX 20"
  ],
  "invalidation": null,
  "levels": [
@@ -551,17 +551,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798578000,
-   "o": 3541.52,
-   "h": 3542.7,
-   "l": 3540.72,
-   "c": 3541.02,
-   "e20": 3542.94,
-   "e50": 3548.42,
-   "vw": 3584.86,
-   "dl": -210.0
-  },
   {
    "t": 1798578300,
    "o": 3540.97,
@@ -2187,8 +2176,8 @@
    "c": 3547.36,
    "e20": 3551.21,
    "e50": 3554.79,
-   "vw": 3553.56,
-   "dl": -0.0
+   "vw": 3553.55,
+   "dl": -57.0
   },
   {
    "t": 1798626300,
@@ -2198,7 +2187,18 @@
    "c": 3548.09,
    "e20": 3550.92,
    "e50": 3554.53,
-   "vw": 3553.56,
+   "vw": 3553.55,
+   "dl": 0.0
+  },
+  {
+   "t": 1798626600,
+   "o": 3547.98,
+   "h": 3549.1,
+   "l": 3547.35,
+   "c": 3548.38,
+   "e20": 3550.67,
+   "e50": 3554.29,
+   "vw": 3553.55,
    "dl": 0.0
   }
  ],
