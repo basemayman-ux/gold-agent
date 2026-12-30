@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-30T16:30:46.443528+00:00",
- "dubai_time": "Wed 30 Dec 2026, 20:30",
+ "generated_utc": "2026-12-30T16:40:43.729620+00:00",
+ "dubai_time": "Wed 30 Dec 2026, 20:40",
  "session": "New York",
- "price": 3525.66,
+ "price": 3527.97,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2026-12-30T16:25:00+00:00",
+ "data_age_min": 0.7,
+ "last_bar_utc": "2026-12-30T16:35:00+00:00",
  "warnings": [],
  "regime": "Breakout",
  "bias": {
@@ -44,19 +44,19 @@
  "vwap": {
   "value": 3546.31,
   "side": "Below",
-  "crosses_2h": 2,
+  "crosses_2h": 1,
   "volume_weighted": true
  },
- "rsi7": 27.4,
- "rsi14": 32.6,
+ "rsi7": 36.9,
+ "rsi14": 37.3,
  "adx14": {
-  "M5": 32.9,
+  "M5": 32.8,
   "M15": 27.0
  },
  "atr14": {
-  "M5": 4.48,
+  "M5": 4.33,
   "M15": 7.49,
-  "percentile": 89
+  "percentile": 85
  },
  "volume": "RVOL 1.67\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -501,7 +501,7 @@
   "available": true,
   "leg_ratio": -0.259,
   "session_delta": 525.0,
-  "session_slope": -1551.0,
+  "session_slope": -1618.0,
   "divergence": null,
   "absorption": null
  },
@@ -519,7 +519,7 @@
   ],
   "detail": "FOMC Meeting Minutes at 23:00 Dubai (score reduced, not blocked)"
  },
- "spread": "eToro now: sell 3527.31 / buy 3527.51 (spread $0.20)",
+ "spread": "eToro now: sell 3527.13 / buy 3527.33 (spread $0.20)",
  "score": 70,
  "score_parts": {
   "structure": 25,
@@ -545,7 +545,7 @@
   "No liquidity sweep or clean continuation setup",
   "M5 bearish CHOCH through 3538.53",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bearish",
-  "RSI7 27, RSI14 33, M15 ADX 27, RVOL 1.7\u00d7",
+  "RSI7 37, RSI14 37, M15 ADX 27, RVOL 1.7\u00d7",
   "Profile & flow: Accepted below prior VAL 3564.50 (initiative selling); setup-leg delta -0.26",
   "Weak components: liquidity"
  ],
@@ -600,8 +600,14 @@
    "swept": false
   },
   {
-   "name": "London high",
+   "name": "Equal highs",
    "price": 3568.29,
+   "side": "buy",
+   "swept": false
+  },
+  {
+   "name": "Equal highs",
+   "price": 3568.07,
    "side": "buy",
    "swept": false
   },
@@ -640,37 +646,9 @@
    "price": 3521.31,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "H1 swing low",
-   "price": 3426.48,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798603200,
-   "o": 3550.09,
-   "h": 3550.09,
-   "l": 3548.09,
-   "c": 3548.47,
-   "e20": 3550.25,
-   "e50": 3548.8,
-   "vw": 3546.16,
-   "dl": -153.0
-  },
-  {
-   "t": 1798603500,
-   "o": 3548.42,
-   "h": 3549.44,
-   "l": 3547.98,
-   "c": 3548.73,
-   "e20": 3550.11,
-   "e50": 3548.79,
-   "vw": 3546.2,
-   "dl": 7.0
-  },
   {
    "t": 1798603800,
    "o": 3548.73,
@@ -2296,6 +2274,28 @@
    "c": 3525.66,
    "e20": 3536.01,
    "e50": 3539.3,
+   "vw": 3546.31,
+   "dl": 0.0
+  },
+  {
+   "t": 1798648200,
+   "o": 3525.66,
+   "h": 3529.47,
+   "l": 3525.61,
+   "c": 3528.58,
+   "e20": 3535.31,
+   "e50": 3538.87,
+   "vw": 3546.31,
+   "dl": 0.0
+  },
+  {
+   "t": 1798648500,
+   "o": 3528.49,
+   "h": 3528.6,
+   "l": 3525.64,
+   "c": 3527.97,
+   "e20": 3534.61,
+   "e50": 3538.45,
    "vw": 3546.31,
    "dl": 0.0
   }
