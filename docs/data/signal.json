@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-31T15:40:35.126259+00:00",
- "dubai_time": "Thu 31 Dec 2026, 19:40",
+ "generated_utc": "2026-12-31T15:50:45.566924+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 19:50",
  "session": "London/NY overlap",
- "price": 3578.73,
+ "price": 3575.87,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-31T15:35:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-31T15:45:00+00:00",
  "warnings": [],
  "regime": "High Volatility",
  "bias": {
@@ -47,15 +47,15 @@
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 42.9,
- "rsi14": 52.1,
+ "rsi7": 36.3,
+ "rsi14": 48.3,
  "adx14": {
-  "M5": 17.0,
-  "M15": 26.1
+  "M5": 16.8,
+  "M15": 26.5
  },
  "atr14": {
-  "M5": 6.54,
-  "M15": 9.11,
+  "M5": 6.19,
+  "M15": 9.17,
   "percentile": 99
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
@@ -767,7 +767,7 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3577.63 / buy 3577.83 (spread $0.20)",
+ "spread": "eToro now: sell 3577.82 / buy 3578.02 (spread $0.20)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -833,6 +833,12 @@
    "swept": true
   },
   {
+   "name": "M15 swing low",
+   "price": 3572.75,
+   "side": "sell",
+   "swept": false
+  },
+  {
    "name": "Previous day high",
    "price": 3572.53,
    "side": "buy",
@@ -873,37 +879,9 @@
    "price": 3513.73,
    "side": "sell",
    "swept": true
-  },
-  {
-   "name": "Asian low",
-   "price": 3509.26,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798686600,
-   "o": 3568.72,
-   "h": 3570.1,
-   "l": 3563.37,
-   "c": 3563.42,
-   "e20": 3546.69,
-   "e50": 3535.41,
-   "vw": 3540.88,
-   "dl": -541.0
-  },
-  {
-   "t": 1798686900,
-   "o": 3563.22,
-   "h": 3567.3,
-   "l": 3563.18,
-   "c": 3565.46,
-   "e20": 3548.48,
-   "e50": 3536.58,
-   "vw": 3541.38,
-   "dl": 36.0
-  },
   {
    "t": 1798687200,
    "o": 3565.19,
@@ -2529,6 +2507,28 @@
    "c": 3578.73,
    "e20": 3579.34,
    "e50": 3571.8,
+   "vw": 3562.43,
+   "dl": 0.0
+  },
+  {
+   "t": 1798731600,
+   "o": 3578.72,
+   "h": 3580.19,
+   "l": 3576.11,
+   "c": 3577.2,
+   "e20": 3579.14,
+   "e50": 3572.01,
+   "vw": 3562.43,
+   "dl": -0.0
+  },
+  {
+   "t": 1798731900,
+   "o": 3577.14,
+   "h": 3577.25,
+   "l": 3573.34,
+   "c": 3575.87,
+   "e20": 3578.83,
+   "e50": 3572.16,
    "vw": 3562.43,
    "dl": 0.0
   }
