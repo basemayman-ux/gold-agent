@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-31T02:20:32.913869+00:00",
- "dubai_time": "Thu 31 Dec 2026, 06:20",
+ "generated_utc": "2026-12-31T02:30:47.614312+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 06:30",
  "session": "Asia",
- "price": 3533.51,
+ "price": 3537.61,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.5,
- "last_bar_utc": "2026-12-31T02:15:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-31T02:25:00+00:00",
  "warnings": [],
- "regime": "High Volatility",
+ "regime": "Trend",
  "bias": {
   "H4": "Bearish",
   "H1": "Bearish",
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "LL"
+   "HL"
   ]
  },
  "ema200": {
@@ -44,19 +44,19 @@
  "vwap": {
   "value": 3522.42,
   "side": "Above",
-  "crosses_2h": 3,
+  "crosses_2h": 2,
   "volume_weighted": true
  },
- "rsi7": 68.5,
- "rsi14": 63.2,
+ "rsi7": 78.1,
+ "rsi14": 68.5,
  "adx14": {
-  "M5": 22.3,
-  "M15": 12.0
+  "M5": 23.9,
+  "M15": 12.9
  },
  "atr14": {
-  "M5": 4.56,
-  "M15": 6.53,
-  "percentile": 90
+  "M5": 4.48,
+  "M15": 6.6,
+  "percentile": 89
  },
  "volume": "RVOL 3.42\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -296,6 +296,38 @@
     [
      3536.25,
      25.8
+    ],
+    [
+     3536.75,
+     0.0
+    ],
+    [
+     3537.25,
+     0.0
+    ],
+    [
+     3537.75,
+     0.0
+    ],
+    [
+     3538.25,
+     0.0
+    ],
+    [
+     3538.75,
+     0.0
+    ],
+    [
+     3539.25,
+     0.0
+    ],
+    [
+     3539.75,
+     0.0
+    ],
+    [
+     3540.25,
+     0.0
     ]
    ]
   },
@@ -305,27 +337,27 @@
   "available": true,
   "leg_ratio": 0.08,
   "session_delta": 15.0,
-  "session_slope": 516.0,
+  "session_slope": 165.0,
   "divergence": true,
   "absorption": false
  },
  "liquidity_event": "M15 swing high 3530.38 swept (buy-side), rejection wick",
- "bos_choch": "M5 CHOCH bullish through 3525.84 at 05:20",
+ "bos_choch": "M5 BOS bullish through 3536.47 at 06:25",
  "news": {
   "risk": "Low",
   "status": "live",
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3533.11 / buy 3533.31 (spread $0.20)",
- "score": 57,
+ "spread": "eToro now: sell 3537.42 / buy 3537.62 (spread $0.20)",
+ "score": 67,
  "score_parts": {
   "structure": 19,
-  "liquidity": 12,
+  "liquidity": 17,
   "momentum": 1,
-  "vwap": 1,
+  "vwap": 3,
   "volume_flow": 11,
-  "volatility": 2,
+  "volatility": 5,
   "session": 1,
   "news": 10
  },
@@ -341,7 +373,7 @@
  "why": [
   "M15 swing high at 3530.38 swept, then rejection wick",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 neutral",
-  "RSI7 69, RSI14 63, M15 ADX 12, RVOL 3.4\u00d7",
+  "RSI7 78, RSI14 69, M15 ADX 13, RVOL 3.4\u00d7",
   "Profile & flow: Sweep happened at the value-area high (responsive selling); setup-leg delta +0.08, delta divergence at the sweep",
   "Weak components: momentum, vwap, session"
  ],
@@ -433,28 +465,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798635000,
-   "o": 3528.3,
-   "h": 3529.07,
-   "l": 3526.83,
-   "c": 3528.26,
-   "e20": 3535.08,
-   "e50": 3542.38,
-   "vw": 3549.38,
-   "dl": 62.0
-  },
-  {
-   "t": 1798635300,
-   "o": 3528.25,
-   "h": 3529.16,
-   "l": 3526.79,
-   "c": 3527.6,
-   "e20": 3534.37,
-   "e50": 3541.8,
-   "vw": 3549.25,
-   "dl": -80.0
-  },
   {
    "t": 1798635600,
    "o": 3527.6,
@@ -2082,6 +2092,28 @@
    "e50": 3525.22,
    "vw": 3522.42,
    "dl": -0.0
+  },
+  {
+   "t": 1798683600,
+   "o": 3533.51,
+   "h": 3535.26,
+   "l": 3533.04,
+   "c": 3534.52,
+   "e20": 3528.43,
+   "e50": 3525.58,
+   "vw": 3522.42,
+   "dl": 0.0
+  },
+  {
+   "t": 1798683900,
+   "o": 3534.56,
+   "h": 3540.12,
+   "l": 3534.54,
+   "c": 3537.61,
+   "e20": 3529.3,
+   "e50": 3526.05,
+   "vw": 3522.42,
+   "dl": 0.0
   }
  ],
  "journal": {
