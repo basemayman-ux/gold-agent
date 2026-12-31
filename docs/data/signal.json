@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-31T09:50:39.753862+00:00",
- "dubai_time": "Thu 31 Dec 2026, 13:50",
+ "generated_utc": "2026-12-31T10:01:05.395632+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 14:01",
  "session": "London",
- "price": 3564.44,
+ "price": 3566.34,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.7,
- "last_bar_utc": "2026-12-31T09:45:00+00:00",
+ "data_age_min": 1.1,
+ "last_bar_utc": "2026-12-31T09:55:00+00:00",
  "warnings": [],
  "regime": "Breakout",
  "bias": {
   "H4": "Bearish",
   "H1": "Bullish",
   "M15": "Neutral",
-  "M5": "Neutral"
+  "M5": "Bearish"
  },
  "swings": {
   "H4": [
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -47,16 +47,16 @@
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 43.5,
- "rsi14": 48.3,
+ "rsi7": 50.0,
+ "rsi14": 51.4,
  "adx14": {
-  "M5": 15.8,
-  "M15": 24.7
+  "M5": 13.7,
+  "M15": 24.5
  },
  "atr14": {
-  "M5": 3.85,
-  "M15": 7.3,
-  "percentile": 65
+  "M5": 3.69,
+  "M15": 7.05,
+  "percentile": 59
  },
  "volume": "RVOL 1.65\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -649,7 +649,7 @@
   "available": true,
   "leg_ratio": -0.012,
   "session_delta": 2916.0,
-  "session_slope": 603.0,
+  "session_slope": 305.0,
   "divergence": null,
   "absorption": null
  },
@@ -661,12 +661,12 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3565.14 / buy 3565.34 (spread $0.20)",
- "score": 64,
+ "spread": "eToro now: sell 3564.25 / buy 3564.58 (spread $0.33)",
+ "score": 77,
  "score_parts": {
   "structure": 12,
-  "liquidity": 7,
-  "momentum": 7,
+  "liquidity": 15,
+  "momentum": 12,
   "vwap": 8,
   "volume_flow": 11,
   "volatility": 5,
@@ -684,7 +684,7 @@
  "plan": null,
  "why": [
   "H4 (Bearish) and H1 (Bullish) conflict",
-  "Setup score would be 64/100 (not tradable while blocked)"
+  "Setup score would be 77/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -786,28 +786,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798662000,
-   "o": 3523.38,
-   "h": 3528.88,
-   "l": 3523.13,
-   "c": 3525.86,
-   "e20": 3524.0,
-   "e50": 3525.96,
-   "vw": 3539.71,
-   "dl": -21.0
-  },
-  {
-   "t": 1798662300,
-   "o": 3525.86,
-   "h": 3527.61,
-   "l": 3524.62,
-   "c": 3524.79,
-   "e20": 3524.07,
-   "e50": 3525.91,
-   "vw": 3539.66,
-   "dl": -301.0
-  },
   {
    "t": 1798662600,
    "o": 3524.79,
@@ -2435,6 +2413,28 @@
    "e50": 3564.47,
    "vw": 3555.78,
    "dl": -0.0
+  },
+  {
+   "t": 1798710600,
+   "o": 3564.43,
+   "h": 3567.83,
+   "l": 3564.43,
+   "c": 3566.15,
+   "e20": 3565.79,
+   "e50": 3564.54,
+   "vw": 3555.78,
+   "dl": 0.0
+  },
+  {
+   "t": 1798710900,
+   "o": 3566.14,
+   "h": 3566.36,
+   "l": 3564.34,
+   "c": 3566.34,
+   "e20": 3565.84,
+   "e50": 3564.61,
+   "vw": 3555.78,
+   "dl": 0.0
   }
  ],
  "journal": {
