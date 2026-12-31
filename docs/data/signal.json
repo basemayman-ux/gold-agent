@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-31T18:00:51.195942+00:00",
- "dubai_time": "Thu 31 Dec 2026, 22:00",
+ "generated_utc": "2026-12-31T18:10:35.139835+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 22:10",
  "session": "New York",
- "price": 3575.45,
+ "price": 3581.96,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.9,
- "last_bar_utc": "2026-12-31T17:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2026-12-31T18:05:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
   "H4": "Bearish",
   "H1": "Bullish",
   "M15": "Neutral",
-  "M5": "Neutral"
+  "M5": "Bearish"
  },
  "swings": {
   "H4": [
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -47,16 +47,16 @@
   "crosses_2h": 0,
   "volume_weighted": true
  },
- "rsi7": 52.0,
- "rsi14": 50.2,
+ "rsi7": 70.9,
+ "rsi14": 60.0,
  "adx14": {
-  "M5": 11.1,
+  "M5": 11.8,
   "M15": 23.7
  },
  "atr14": {
-  "M5": 4.54,
+  "M5": 4.48,
   "M15": 8.12,
-  "percentile": 86
+  "percentile": 85
  },
  "volume": "RVOL 1.15\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -760,7 +760,7 @@
   "available": true,
   "leg_ratio": 0.103,
   "session_delta": 5283.0,
-  "session_slope": 525.0,
+  "session_slope": 0.0,
   "divergence": null,
   "absorption": null
  },
@@ -772,14 +772,14 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3576.94 / buy 3577.15 (spread $0.21)",
- "score": 67,
+ "spread": "eToro now: sell 3581.53 / buy 3581.74 (spread $0.21)",
+ "score": 66,
  "score_parts": {
   "structure": 12,
   "liquidity": 7,
   "momentum": 11,
   "vwap": 8,
-  "volume_flow": 10,
+  "volume_flow": 9,
   "volatility": 5,
   "session": 4,
   "news": 10
@@ -795,7 +795,7 @@
  "plan": null,
  "why": [
   "H4 (Bearish) and H1 (Bullish) conflict",
-  "Setup score would be 67/100 (not tradable while blocked)"
+  "Setup score would be 66/100 (not tradable while blocked)"
  ],
  "invalidation": null,
  "levels": [
@@ -897,28 +897,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798695000,
-   "o": 3562.98,
-   "h": 3563.29,
-   "l": 3557.14,
-   "c": 3562.92,
-   "e20": 3569.92,
-   "e50": 3560.1,
-   "vw": 3552.32,
-   "dl": 590.0
-  },
-  {
-   "t": 1798695300,
-   "o": 3562.92,
-   "h": 3565.76,
-   "l": 3561.45,
-   "c": 3564.12,
-   "e20": 3569.37,
-   "e50": 3560.26,
-   "vw": 3552.45,
-   "dl": 72.0
-  },
   {
    "t": 1798695600,
    "o": 3564.12,
@@ -2544,6 +2522,28 @@
    "c": 3575.45,
    "e20": 3575.35,
    "e50": 3574.0,
+   "vw": 3564.82,
+   "dl": 0.0
+  },
+  {
+   "t": 1798740000,
+   "o": 3575.32,
+   "h": 3578.59,
+   "l": 3574.81,
+   "c": 3578.52,
+   "e20": 3575.65,
+   "e50": 3574.18,
+   "vw": 3564.82,
+   "dl": 0.0
+  },
+  {
+   "t": 1798740300,
+   "o": 3578.52,
+   "h": 3582.87,
+   "l": 3578.43,
+   "c": 3581.96,
+   "e20": 3576.25,
+   "e50": 3574.48,
    "vw": 3564.82,
    "dl": 0.0
   }
