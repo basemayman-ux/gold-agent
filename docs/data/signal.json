@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-31T14:20:40.474491+00:00",
- "dubai_time": "Thu 31 Dec 2026, 18:20",
+ "generated_utc": "2026-12-31T14:30:43.905153+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 18:30",
  "session": "London/NY overlap",
- "price": 3589.49,
+ "price": 3582.35,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.7,
- "last_bar_utc": "2026-12-31T14:15:00+00:00",
+ "last_bar_utc": "2026-12-31T14:25:00+00:00",
  "warnings": [],
  "regime": "High Volatility",
  "bias": {
@@ -47,15 +47,15 @@
   "crosses_2h": 1,
   "volume_weighted": true
  },
- "rsi7": 92.6,
- "rsi14": 84.7,
+ "rsi7": 67.1,
+ "rsi14": 69.8,
  "adx14": {
-  "M5": 30.0,
-  "M15": 17.1
+  "M5": 32.6,
+  "M15": 19.9
  },
  "atr14": {
-  "M5": 5.19,
-  "M15": 7.74,
+  "M5": 5.39,
+  "M15": 8.05,
   "percentile": 95
  },
  "volume": "RVOL 3.13\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
@@ -66,12 +66,7 @@
    "vah": 3549.0,
    "val": 3516.5
   },
-  "naked_pocs": [
-   {
-    "price": 3590.75,
-    "day": "Tue 29 Dec"
-   }
-  ],
+  "naked_pocs": [],
   "developing": {
    "poc": 3567.25,
    "vah": 3575.0,
@@ -724,6 +719,18 @@
     [
      3589.75,
      0.0
+    ],
+    [
+     3590.25,
+     0.0
+    ],
+    [
+     3590.75,
+     0.0
+    ],
+    [
+     3591.25,
+     0.0
     ]
    ]
   },
@@ -733,7 +740,7 @@
   "available": true,
   "leg_ratio": 0.367,
   "session_delta": 2985.0,
-  "session_slope": 1419.0,
+  "session_slope": 1414.0,
   "divergence": null,
   "absorption": null
  },
@@ -745,7 +752,7 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3588.98 / buy 3589.18 (spread $0.20)",
+ "spread": "eToro now: sell 3583.97 / buy 3584.17 (spread $0.20)",
  "score": 44,
  "score_parts": {
   "structure": 15,
@@ -770,7 +777,7 @@
   "No logical structural stop available",
   "No liquidity sweep or clean continuation setup",
   "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bullish",
-  "RSI7 93, RSI14 85, M15 ADX 17, RVOL 3.1\u00d7",
+  "RSI7 67, RSI14 70, M15 ADX 20, RVOL 3.1\u00d7",
   "Profile & flow: Selling in the upper half of developing value; setup-leg delta +0.37",
   "Weak components: liquidity, momentum, vwap"
  ],
@@ -797,12 +804,6 @@
   {
    "name": "H1 swing high",
    "price": 3599.21,
-   "side": "buy",
-   "swept": false
-  },
-  {
-   "name": "Naked POC (Tue 29 Dec)",
-   "price": 3590.75,
    "side": "buy",
    "swept": false
   },
@@ -871,31 +872,15 @@
    "price": 3513.73,
    "side": "sell",
    "swept": true
+  },
+  {
+   "name": "Asian low",
+   "price": 3509.26,
+   "side": "sell",
+   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798681800,
-   "o": 3535.42,
-   "h": 3536.47,
-   "l": 3530.59,
-   "c": 3530.59,
-   "e20": 3524.72,
-   "e50": 3523.61,
-   "vw": 3521.58,
-   "dl": -309.0
-  },
-  {
-   "t": 1798682100,
-   "o": 3530.93,
-   "h": 3533.02,
-   "l": 3528.9,
-   "c": 3531.73,
-   "e20": 3525.39,
-   "e50": 3523.93,
-   "vw": 3521.91,
-   "dl": 88.0
-  },
   {
    "t": 1798682400,
    "o": 3531.62,
@@ -2523,6 +2508,28 @@
    "e50": 3561.86,
    "vw": 3556.96,
    "dl": 0.0
+  },
+  {
+   "t": 1798726800,
+   "o": 3589.52,
+   "h": 3591.45,
+   "l": 3586.49,
+   "c": 3588.77,
+   "e20": 3569.07,
+   "e50": 3562.91,
+   "vw": 3556.96,
+   "dl": -0.0
+  },
+  {
+   "t": 1798727100,
+   "o": 3588.75,
+   "h": 3590.45,
+   "l": 3582.26,
+   "c": 3582.35,
+   "e20": 3570.33,
+   "e50": 3563.67,
+   "vw": 3556.96,
+   "dl": -0.0
   }
  ],
  "journal": {
