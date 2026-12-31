@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-31T13:50:34.429136+00:00",
- "dubai_time": "Thu 31 Dec 2026, 17:50",
+ "generated_utc": "2026-12-31T14:00:46.709917+00:00",
+ "dubai_time": "Thu 31 Dec 2026, 18:00",
  "session": "London/NY overlap",
- "price": 3568.09,
+ "price": 3568.55,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.6,
- "last_bar_utc": "2026-12-31T13:45:00+00:00",
+ "data_age_min": 0.8,
+ "last_bar_utc": "2026-12-31T13:55:00+00:00",
  "warnings": [],
  "regime": "Trend",
  "bias": {
@@ -38,25 +38,25 @@
   "H1": "below"
  },
  "ema20_50": {
-  "M5": "EMA20 below EMA50",
+  "M5": "EMA20 above EMA50",
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
   "value": 3556.42,
   "side": "Above",
-  "crosses_2h": 2,
+  "crosses_2h": 1,
   "volume_weighted": true
  },
- "rsi7": 82.6,
- "rsi14": 71.6,
+ "rsi7": 80.1,
+ "rsi14": 70.8,
  "adx14": {
-  "M5": 13.4,
-  "M15": 12.8
+  "M5": 18.3,
+  "M15": 14.4
  },
  "atr14": {
-  "M5": 3.77,
-  "M15": 6.61,
-  "percentile": 62
+  "M5": 3.85,
+  "M15": 6.83,
+  "percentile": 64
  },
  "volume": "RVOL 1.59\u00d7 on the setup leg \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -649,7 +649,7 @@
   "available": true,
   "leg_ratio": -0.12,
   "session_delta": 1539.0,
-  "session_slope": 160.0,
+  "session_slope": 289.0,
   "divergence": null,
   "absorption": null
  },
@@ -661,33 +661,35 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3568.59 / buy 3568.79 (spread $0.20)",
- "score": 55,
+ "spread": "eToro now: sell 3570.91 / buy 3571.11 (spread $0.20)",
+ "score": 71,
  "score_parts": {
-  "structure": 15,
-  "liquidity": 8,
-  "momentum": 1,
-  "vwap": 3,
-  "volume_flow": 8,
+  "structure": 22,
+  "liquidity": 16,
+  "momentum": 3,
+  "vwap": 8,
+  "volume_flow": 2,
   "volatility": 5,
   "session": 5,
   "news": 10
  },
  "candidate": "SHORT",
- "decision": "NO TRADE",
- "headline": "No trade",
- "quality": "NO TRADE",
- "setup": "trend",
- "range": null,
+ "decision": "WAIT",
+ "headline": "Wait",
+ "quality": "WATCH",
+ "setup": "range",
+ "range": {
+  "lo": 3548.27,
+  "hi": 3573.82
+ },
  "mode": "active",
  "min_score": 85,
  "plan": null,
  "why": [
-  "No liquidity sweep or clean continuation setup",
-  "H4 bearish (Price clearly below H4 EMA200), H1 bearish, M15 bullish",
-  "RSI7 83, RSI14 72, M15 ADX 13, RVOL 1.6\u00d7",
-  "Profile & flow: Selling right above a POC/VAL (demand below); setup-leg delta -0.12",
-  "Weak components: momentum, vwap"
+  "Range setup score 71/100 is below the 85 minimum",
+  "Range trade: range high 3573.82 tested, then rejection wick",
+  "Gold has ranged 3548.27\u20133573.82 (tested 5\u00d7 low, 4\u00d7 high); target is the bottom of the range",
+  "RSI7 80, M15 ADX 14"
  ],
  "invalidation": null,
  "levels": [
@@ -746,6 +748,12 @@
    "swept": true
   },
   {
+   "name": "M15 swing low",
+   "price": 3550.65,
+   "side": "sell",
+   "swept": false
+  },
+  {
    "name": "Prior VAH",
    "price": 3549.0,
    "side": "sell",
@@ -780,37 +788,9 @@
    "price": 3509.26,
    "side": "sell",
    "swept": false
-  },
-  {
-   "name": "H1 swing low",
-   "price": 3426.48,
-   "side": "sell",
-   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798680000,
-   "o": 3518.5,
-   "h": 3527.96,
-   "l": 3518.47,
-   "c": 3526.76,
-   "e20": 3520.4,
-   "e50": 3521.96,
-   "vw": 3518.95,
-   "dl": 344.0
-  },
-  {
-   "t": 1798680300,
-   "o": 3526.76,
-   "h": 3527.46,
-   "l": 3523.3,
-   "c": 3525.48,
-   "e20": 3520.88,
-   "e50": 3522.09,
-   "vw": 3519.14,
-   "dl": 7.0
-  },
   {
    "t": 1798680600,
    "o": 3525.48,
@@ -2438,6 +2418,28 @@
    "e50": 3557.51,
    "vw": 3556.42,
    "dl": 0.0
+  },
+  {
+   "t": 1798725000,
+   "o": 3568.08,
+   "h": 3569.16,
+   "l": 3565.72,
+   "c": 3567.25,
+   "e20": 3558.3,
+   "e50": 3557.89,
+   "vw": 3556.42,
+   "dl": -0.0
+  },
+  {
+   "t": 1798725300,
+   "o": 3567.23,
+   "h": 3572.5,
+   "l": 3567.23,
+   "c": 3568.55,
+   "e20": 3559.28,
+   "e50": 3558.31,
+   "vw": 3556.42,
+   "dl": -0.0
   }
  ],
  "journal": {
