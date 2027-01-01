@@ -1,19 +1,19 @@
 {
- "generated_utc": "2027-01-01T14:10:29.848022+00:00",
- "dubai_time": "Fri 01 Jan 2027, 18:10",
+ "generated_utc": "2027-01-01T14:20:32.919167+00:00",
+ "dubai_time": "Fri 01 Jan 2027, 18:20",
  "session": "London/NY overlap",
- "price": 3573.4,
+ "price": 3573.41,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
  "data_age_min": 0.5,
- "last_bar_utc": "2027-01-01T14:05:00+00:00",
+ "last_bar_utc": "2027-01-01T14:15:00+00:00",
  "warnings": [],
- "regime": "Range",
+ "regime": "Transition",
  "bias": {
   "H4": "Neutral",
   "H1": "Neutral",
   "M15": "Bearish",
-  "M5": "Neutral"
+  "M5": "Bearish"
  },
  "swings": {
   "H4": [
@@ -30,7 +30,7 @@
   ],
   "M5": [
    "HH",
-   "HL"
+   "LL"
   ]
  },
  "ema200": {
@@ -42,21 +42,21 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3573.4,
+  "value": 3573.41,
   "side": "Choppy",
-  "crosses_2h": 12,
+  "crosses_2h": 13,
   "volume_weighted": true
  },
- "rsi7": 28.2,
- "rsi14": 28.1,
+ "rsi7": 30.0,
+ "rsi14": 29.1,
  "adx14": {
-  "M5": 68.1,
-  "M15": 16.3
+  "M5": 67.9,
+  "M15": 18.5
  },
  "atr14": {
-  "M5": 0.1,
-  "M15": 0.23,
-  "percentile": 8
+  "M5": 0.08,
+  "M15": 0.27,
+  "percentile": 7
  },
  "volume": "Not available \u2014 COMEX GC futures (Yahoo, delayed)",
  "profile": {
@@ -86,7 +86,7 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3573.40 / buy 3583.00 (spread $9.60)",
+ "spread": "eToro now: sell 3573.41 / buy 3583.00 (spread $9.59)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -99,8 +99,7 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree",
-  "MARKET CHOP \u2014 ADX weak, VWAP crossed 12\u00d7 in 2h"
+  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree"
  ],
  "invalidation": null,
  "levels": [
@@ -183,12 +182,6 @@
    "swept": true
   },
   {
-   "name": "M15 swing low",
-   "price": 3573.1,
-   "side": "sell",
-   "swept": false
-  },
-  {
    "name": "Asian low",
    "price": 3570.2,
    "side": "sell",
@@ -199,31 +192,15 @@
    "price": 3569.72,
    "side": "sell",
    "swept": false
+  },
+  {
+   "name": "H1 swing low",
+   "price": 3565.19,
+   "side": "sell",
+   "swept": false
   }
  ],
  "chart": [
-  {
-   "t": 1798767600,
-   "o": 3572.6,
-   "h": 3572.6,
-   "l": 3572.02,
-   "c": 3572.1,
-   "e20": 3573.68,
-   "e50": 3574.47,
-   "vw": 3572.24,
-   "dl": -0.0
-  },
-  {
-   "t": 1798767900,
-   "o": 3572.1,
-   "h": 3573.2,
-   "l": 3572.1,
-   "c": 3573.2,
-   "e20": 3573.64,
-   "e50": 3574.42,
-   "vw": 3572.83,
-   "dl": 0.0
-  },
   {
    "t": 1798768200,
    "o": 3573.2,
@@ -1850,6 +1827,28 @@
    "e20": 3573.66,
    "e50": 3573.83,
    "vw": 3573.4,
+   "dl": 0.0
+  },
+  {
+   "t": 1798812600,
+   "o": 3573.4,
+   "h": 3573.4,
+   "l": 3573.4,
+   "c": 3573.4,
+   "e20": 3573.64,
+   "e50": 3573.81,
+   "vw": 3573.4,
+   "dl": 0.0
+  },
+  {
+   "t": 1798812900,
+   "o": 3573.4,
+   "h": 3573.41,
+   "l": 3573.4,
+   "c": 3573.41,
+   "e20": 3573.62,
+   "e50": 3573.8,
+   "vw": 3573.41,
    "dl": 0.0
   }
  ],
