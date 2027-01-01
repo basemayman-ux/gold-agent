@@ -1,14 +1,14 @@
 {
- "generated_utc": "2027-01-01T12:00:48.880972+00:00",
- "dubai_time": "Fri 01 Jan 2027, 16:00",
+ "generated_utc": "2027-01-01T12:10:34.981145+00:00",
+ "dubai_time": "Fri 01 Jan 2027, 16:10",
  "session": "London/NY overlap",
- "price": 3574.01,
+ "price": 3574.0,
  "source": "eToro GOLD (same prices as your eToro app)",
  "volume_source": "COMEX GC futures (Yahoo, delayed)",
- "data_age_min": 0.8,
- "last_bar_utc": "2027-01-01T11:55:00+00:00",
+ "data_age_min": 0.6,
+ "last_bar_utc": "2027-01-01T12:05:00+00:00",
  "warnings": [],
- "regime": "Transition",
+ "regime": "Range",
  "bias": {
   "H4": "Neutral",
   "H1": "Neutral",
@@ -42,15 +42,15 @@
   "M15": "EMA20 above EMA50"
  },
  "vwap": {
-  "value": 3574.01,
-  "side": "Below",
-  "crosses_2h": 2,
+  "value": 3574.0,
+  "side": "Choppy",
+  "crosses_2h": 4,
   "volume_weighted": true
  },
- "rsi7": 0.3,
- "rsi14": 11.1,
+ "rsi7": 0.2,
+ "rsi14": 10.2,
  "adx14": {
-  "M5": 12.6,
+  "M5": 21.6,
   "M15": 3.2
  },
  "atr14": {
@@ -86,7 +86,7 @@
   "upcoming": [],
   "detail": "No high-impact USD event in the next 3 hours"
  },
- "spread": "eToro now: sell 3574.01 / buy 3583.60 (spread $9.59)",
+ "spread": "eToro now: sell 3574.00 / buy 3583.50 (spread $9.50)",
  "score": 0,
  "score_parts": {},
  "candidate": null,
@@ -99,7 +99,8 @@
  "min_score": 85,
  "plan": null,
  "why": [
-  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree"
+  "No clear direction: H1 is neutral and H4, M15 and M5 do not all agree",
+  "MARKET CHOP \u2014 ADX weak, VWAP crossed 4\u00d7 in 2h"
  ],
  "invalidation": null,
  "levels": [
@@ -179,7 +180,7 @@
    "name": "London low",
    "price": 3574.01,
    "side": "sell",
-   "swept": false
+   "swept": true
   },
   {
    "name": "Asian low",
@@ -201,28 +202,6 @@
   }
  ],
  "chart": [
-  {
-   "t": 1798759800,
-   "o": 3575.2,
-   "h": 3575.5,
-   "l": 3574.2,
-   "c": 3575.5,
-   "e20": 3574.92,
-   "e50": 3575.42,
-   "vw": 3575.07,
-   "dl": 0.0
-  },
-  {
-   "t": 1798760100,
-   "o": 3575.5,
-   "h": 3575.5,
-   "l": 3575.5,
-   "c": 3575.5,
-   "e20": 3574.98,
-   "e50": 3575.42,
-   "vw": 3575.5,
-   "dl": 0.0
-  },
   {
    "t": 1798760400,
    "o": 3575.5,
@@ -1849,6 +1828,28 @@
    "e20": 3574.08,
    "e50": 3574.1,
    "vw": 3574.01,
+   "dl": 0.0
+  },
+  {
+   "t": 1798804800,
+   "o": 3574.01,
+   "h": 3574.01,
+   "l": 3574.0,
+   "c": 3574.0,
+   "e20": 3574.08,
+   "e50": 3574.09,
+   "vw": 3574.0,
+   "dl": -0.0
+  },
+  {
+   "t": 1798805100,
+   "o": 3574.0,
+   "h": 3574.0,
+   "l": 3574.0,
+   "c": 3574.0,
+   "e20": 3574.07,
+   "e50": 3574.09,
+   "vw": 3574.0,
    "dl": 0.0
   }
  ],
